@@ -21,9 +21,8 @@ export default async function MapPage({
       <header className="mb-6">
         <h1 className="font-display neon-gradient text-3xl font-bold sm:text-5xl">Leonida Live Map</h1>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-[var(--muted)]">
-          Every dot is a real place in the game — over ten thousand of them. The faint blue ones are
-          buildings, and together they draw the state itself. Switch layers on and off, search for
-          anything, and tick off collectibles as you find them.
+          Over ten thousand real places across Leonida. Collectibles show by default — switch on more layers, search for anything, tap a dot for details (safe codes included) and
+          tick things off as you find them.
         </p>
       </header>
 

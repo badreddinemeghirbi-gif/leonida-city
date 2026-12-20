@@ -11,7 +11,7 @@ type MapData = {
   groups: { name: string; color: string }[];
   cats: { slug: string; name: string; g: number; n: number }[];
   names: string[];
-  districts: [string, string][];
+  districts: [string, string, number, number, number][];
   pts: Pt[];
 };
 
@@ -32,6 +32,12 @@ function saveFound(s: Set<string>) {
     /* storage blocked */
   }
 }
+
+/* ---------- basemap tiles (public/tiles, built by scripts/build-map-tiles.py) ----------
+   gtadb scheme: world -16384..16384 m, origin north-west, 2^(z+2) tiles per side. */
+type TileIndex = { maxZoom: number; tiles: Record<string, string[]> };
+const tileImgs = new Map<string, HTMLImageElement>();
+const TILE_WORLD = 32768;
 
 /* Pre-rendered glow sprites, one per colour — much cheaper than shadowBlur */
 const spriteCache = new Map<string, HTMLCanvasElement>();
@@ -62,6 +68,7 @@ export default function LeonidaMap({
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   const [data, setData] = useState<MapData | null>(null);
+  const [tileIndex, setTileIndex] = useState<{ max: number; have: Record<number, Set<string>> } | null>(null);
   const [error, setError] = useState(false);
 
   /* view: world centre + pixels-per-metre */
@@ -82,12 +89,20 @@ export default function LeonidaMap({
   /* ---------- load ---------- */
   useEffect(() => {
     setFound(loadFound());
+    fetch('/tiles/index.json')
+      .then((r) => r.json())
+      .then((t: TileIndex) =>
+        setTileIndex({
+          max: t.maxZoom,
+          have: Object.fromEntries(Object.entries(t.tiles).map(([z, l]) => [Number(z), new Set(l)])),
+        })
+      )
+      .catch(() => {});
     fetch('/data/leonida-map.json')
       .then((r) => r.json())
       .then((d: MapData) => {
         setData(d);
-        const all = new Set(d.groups.map((_, i) => i).filter((i) => d.groups[i].name !== LANDMARKS));
-        setGroupsOn(all);
+        setGroupsOn(new Set([d.groups.findIndex((g) => g.name === 'Collectibles')]));
         if (initialCat) {
           const ci = d.cats.findIndex((c) => c.slug === initialCat);
           if (ci >= 0) {
@@ -189,39 +204,67 @@ export default function LeonidaMap({
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
 
-    /* grid */
-    ctx.strokeStyle = 'rgba(0,255,255,0.05)';
-    ctx.lineWidth = 1;
-    const step = 1000 * view.current.s;
-    if (step > 12) {
-      const [wx0, wy1] = toWorld(0, 0);
-      const startX = Math.floor(wx0 / 1000) * 1000;
-      const startY = Math.ceil(wy1 / 1000) * 1000;
-      for (let x = startX; ; x += 1000) {
-        const [sx] = toScreen(x, 0);
-        if (sx > w) break;
-        ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, h); ctx.stroke();
-      }
-      for (let y = startY; ; y -= 1000) {
-        const [, sy] = toScreen(0, y);
-        if (sy > h) break;
-        ctx.beginPath(); ctx.moveTo(0, sy); ctx.lineTo(w, sy); ctx.stroke();
-      }
+    /* basemap */
+    ctx.fillStyle = '#080f26';
+    ctx.fillRect(0, 0, w, h);
+    if (tileIndex) {
+      const want = Math.log2(32 * view.current.s * dpr);
+      const zt = Math.max(0, Math.min(tileIndex.max, Math.round(want)));
+      const drawLevel = (z: number) => {
+        const n = 2 ** (z + 2);
+        const tw = TILE_WORLD / n; // metres per tile
+        const [wx0, wy0] = toWorld(0, 0);
+        const [wx1, wy1] = toWorld(w, h);
+        const tx0 = Math.max(0, Math.floor((wx0 + 16384) / tw));
+        const tx1 = Math.min(n - 1, Math.floor((wx1 + 16384) / tw));
+        const ty0 = Math.max(0, Math.floor((16384 - wy0) / tw));
+        const ty1 = Math.min(n - 1, Math.floor((16384 - wy1) / tw));
+        let complete = true;
+        for (let ty = ty0; ty <= ty1; ty++) {
+          for (let tx = tx0; tx <= tx1; tx++) {
+            const key = `${ty}_${tx}`;
+            if (!tileIndex.have[z]?.has(key)) continue;
+            const id = `${z}/${key}`;
+            let img = tileImgs.get(id);
+            if (!img) {
+              img = new Image();
+              img.onload = () => force((k) => k + 1);
+              img.src = `/tiles/${id}.webp`;
+              tileImgs.set(id, img);
+            }
+            if (!img.complete || !img.naturalWidth) { complete = false; continue; }
+            const [sx, sy] = toScreen(tx * tw - 16384, 16384 - ty * tw);
+            const size = tw * view.current.s;
+            ctx.drawImage(img, sx, sy, size + 0.5, size + 0.5);
+          }
+        }
+        return complete;
+      };
+      // lower level first as a placeholder while sharper tiles stream in
+      if (zt > 0) drawLevel(zt - 1);
+      drawLevel(zt);
     }
 
-    /* base layer: landmarks draw the land itself */
-    ctx.fillStyle = 'rgba(120,150,215,0.55)';
-    const r0 = Math.max(1.6, Math.min(3, view.current.s * 30));
-    for (const p of data.pts) {
-      if (catGroup[p[2]] !== landmarkG) continue;
-      const [sx, sy] = toScreen(p[0], p[1]);
-      if (sx < -4 || sy < -4 || sx > w + 4 || sy > h + 4) continue;
-      ctx.fillRect(sx - r0 / 2, sy - r0 / 2, r0, r0);
+    /* district labels */
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (const [name, , dx, dy, total] of data.districts) {
+      /* the basemap has its own street-level labels once you zoom in */
+      if (view.current.s > 0.11) break;
+      if (view.current.s < 0.045 && total < 250) continue;
+      const [sx, sy] = toScreen(dx, dy);
+      if (sx < -80 || sy < -20 || sx > w + 80 || sy > h + 20) continue;
+      ctx.font = `600 ${view.current.s > 0.12 ? 13 : 11}px Inter, system-ui, sans-serif`;
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = 'rgba(0,0,0,0.85)';
+      ctx.strokeText(name.toUpperCase(), sx, sy);
+      ctx.fillStyle = 'rgba(255,255,255,0.85)';
+      ctx.fillText(name.toUpperCase(), sx, sy);
     }
 
     /* glow layer */
     ctx.globalCompositeOperation = 'lighter';
-    const gs = Math.max(7, Math.min(18, view.current.s * 220));
+    const gs = Math.max(6, Math.min(18, view.current.s * 160));
     for (const p of data.pts) {
       if (!isVisible(p)) continue;
       const [sx, sy] = toScreen(p[0], p[1]);
@@ -265,7 +308,7 @@ export default function LeonidaMap({
 
   const zoomAt = (sx: number, sy: number, k: number) => {
     const [wx, wy] = toWorld(sx, sy);
-    const s = Math.max(0.01, Math.min(2.5, view.current.s * k));
+    const s = Math.max(0.01, Math.min(0.9, view.current.s * k));
     view.current.s = s;
     const [nx, ny] = toWorld(sx, sy);
     view.current.cx += wx - nx;
@@ -517,8 +560,9 @@ export default function LeonidaMap({
         )}
 
         <p className="px-1 text-[10px] leading-relaxed text-white/30">
-          Locations: GTAVIMap by jeanropke, GTA VI Landmarks Data (CC BY 4.0, map.gtadb.org) and
-          GTA6Help (CC BY 4.0), compiled by GTA6Help. Recoloured and simplified here.{' '}
+          Map: Yanis &amp; the GTA Mapping Community, GTA VI Map Tiles (CC BY 4.0, map.gtadb.org),
+          recoloured. Locations: GTAVIMap by jeanropke, GTA VI Landmarks Data (CC BY 4.0) and
+          GTA6Help (CC BY 4.0).{' '}
           <Link href="/credits" className="underline">
             Credits
           </Link>
@@ -529,7 +573,7 @@ export default function LeonidaMap({
       <div className="order-1 lg:order-2">
         <div
           ref={wrapRef}
-          className="neon-border relative h-[68vh] min-h-[420px] overflow-hidden rounded-xl bg-[#05030a]"
+          className="neon-border relative h-[68vh] min-h-[420px] overflow-hidden rounded-xl bg-[#080f26]"
         >
           <canvas
             ref={canvasRef}
@@ -541,6 +585,10 @@ export default function LeonidaMap({
             onPointerCancel={(e) => pointers.current.delete(e.pointerId)}
             onPointerLeave={() => setHover(null)}
           />
+
+          <span className="pointer-events-none absolute bottom-1.5 right-2 z-10 text-[9px] text-white/40">
+            Map: Yanis &amp; GTA Mapping Community · GTA VI Map Tiles (CC BY 4.0), map.gtadb.org · recoloured
+          </span>
 
           {!data && (
             <div className="absolute inset-0 flex items-center justify-center">

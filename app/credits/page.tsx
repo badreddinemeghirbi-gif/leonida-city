@@ -10,6 +10,16 @@ export const metadata: Metadata = {
 export default function CreditsPage() {
   return (
     <PageShell title="Data credits" subtitle="The open data this site is built on, and who to thank for it.">
+      <h2>Basemap</h2>
+      <p>
+        The map itself is the <strong>GTA VI community map by Yanis and the GTA Mapping Community</strong>,
+        served as <strong>GTA VI Map Tiles (CC BY 4.0)</strong> by{' '}
+        <a href="https://map.gtadb.org" target="_blank" rel="noopener noreferrer">map.gtadb.org</a>{' '}
+        (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">licence</a>).
+        <strong> Changes we made:</strong> recoloured to a dark neon style, removed the legend and
+        credits panel, re-encoded as WebP. The script that does this is in the site&apos;s repository.
+      </p>
+
       <h2>Map locations</h2>
       <p>
         The live map, district guides, garage and checklist use the{' '}
