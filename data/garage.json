@@ -1,0 +1,1124 @@
+{
+ "standout": [
+  {
+   "name": "Andrew Node's Thrax",
+   "for": null,
+   "district": "Starfish Island",
+   "districtId": "starfish-island",
+   "cat": "standout-vehicles",
+   "id": "7f176384"
+  },
+  {
+   "name": "Beer Nuts Yosemite",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "bef28f79"
+  },
+  {
+   "name": "Big Cat Furia",
+   "for": null,
+   "district": "Starfish Island",
+   "districtId": "starfish-island",
+   "cat": "standout-vehicles",
+   "id": "60c7c6e6"
+  },
+  {
+   "name": "Black Moth Kamacho",
+   "for": null,
+   "district": "Watson Bay",
+   "districtId": "watson-bay",
+   "cat": "standout-vehicles",
+   "id": "37f1295a"
+  },
+  {
+   "name": "Bloodbath Phoenix",
+   "for": null,
+   "district": "Salton",
+   "districtId": "salton",
+   "cat": "standout-vehicles",
+   "id": "42bdcd86"
+  },
+  {
+   "name": "Bloodless Jugular",
+   "for": null,
+   "district": "Belville",
+   "districtId": "belville",
+   "cat": "standout-vehicles",
+   "id": "a3272241"
+  },
+  {
+   "name": "Bourbon Windsor",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "standout-vehicles",
+   "id": "146126b4"
+  },
+  {
+   "name": "Buttermilk Comet Retro",
+   "for": null,
+   "district": "Capri",
+   "districtId": "capri",
+   "cat": "standout-vehicles",
+   "id": "97cda89e"
+  },
+  {
+   "name": "Chameleon Elegy",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "standout-vehicles",
+   "id": "bba2d291"
+  },
+  {
+   "name": "Charred Toros",
+   "for": null,
+   "district": "La Perle",
+   "districtId": "la-perle",
+   "cat": "standout-vehicles",
+   "id": "5a617f70"
+  },
+  {
+   "name": "Cherry Bomb Chino",
+   "for": null,
+   "district": "Little Cuba",
+   "districtId": "little-cuba",
+   "cat": "standout-vehicles",
+   "id": "93924680"
+  },
+  {
+   "name": "Cherry Popper Boxville",
+   "for": null,
+   "district": "Bayside",
+   "districtId": "bayside",
+   "cat": "standout-vehicles",
+   "id": "e9f8bba3"
+  },
+  {
+   "name": "Citrus Ganado",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "standout-vehicles",
+   "id": "78bac964"
+  },
+  {
+   "name": "Cotton Candy Devanity",
+   "for": null,
+   "district": "Vinewood Beach",
+   "districtId": null,
+   "cat": "standout-vehicles",
+   "id": "b4440669"
+  },
+  {
+   "name": "Cultivator Sandking",
+   "for": null,
+   "district": "Mariana County",
+   "districtId": "mariana-county",
+   "cat": "standout-vehicles",
+   "id": "c34f1615"
+  },
+  {
+   "name": "DIY Chavos",
+   "for": null,
+   "district": "La Perle",
+   "districtId": "la-perle",
+   "cat": "standout-vehicles",
+   "id": "3edd3a57"
+  },
+  {
+   "name": "DWNPLY's Schutzen",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "standout-vehicles",
+   "id": "efe1bb6c"
+  },
+  {
+   "name": "Devil's Rope Gauntlet",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "standout-vehicles",
+   "id": "1a62c6ed"
+  },
+  {
+   "name": "Diamond Jubilee",
+   "for": null,
+   "district": "Leaf Links",
+   "districtId": "leaf-links",
+   "cat": "standout-vehicles",
+   "id": "380ce212"
+  },
+  {
+   "name": "Dragon Gate Furia",
+   "for": null,
+   "district": "Washington Beach",
+   "districtId": "washington-beach",
+   "cat": "standout-vehicles",
+   "id": "e7efbd01"
+  },
+  {
+   "name": "DriveShaft Gauntlet",
+   "for": null,
+   "district": "Lummox County",
+   "districtId": "lummox-county",
+   "cat": "standout-vehicles",
+   "id": "cc589cc0"
+  },
+  {
+   "name": "DriveShaft Youga",
+   "for": null,
+   "district": "Millport",
+   "districtId": "millport",
+   "cat": "standout-vehicles",
+   "id": "5b3b5584"
+  },
+  {
+   "name": "Emancipator Stallion",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "standout-vehicles",
+   "id": "916e36fc"
+  },
+  {
+   "name": "Fatstaks Dubsta",
+   "for": null,
+   "district": "Starfish Island",
+   "districtId": "starfish-island",
+   "cat": "standout-vehicles",
+   "id": "3a47b3fe"
+  },
+  {
+   "name": "Firebug Dominator",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "e5f57b69"
+  },
+  {
+   "name": "Flamingo Bobcat",
+   "for": null,
+   "district": "Belpoint",
+   "districtId": null,
+   "cat": "standout-vehicles",
+   "id": "7e801d46"
+  },
+  {
+   "name": "Freddie's Dubsta",
+   "for": null,
+   "district": "Kelly County",
+   "districtId": "kelly-county",
+   "cat": "standout-vehicles",
+   "id": "0e70f3f0"
+  },
+  {
+   "name": "Fruit Outlet Walton",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "4747c8ce"
+  },
+  {
+   "name": "Gator Shack Bison",
+   "for": null,
+   "district": "Mariana County",
+   "districtId": "mariana-county",
+   "cat": "standout-vehicles",
+   "id": "7624ba4f"
+  },
+  {
+   "name": "Gentrifier Comet",
+   "for": null,
+   "district": "Salton",
+   "districtId": "salton",
+   "cat": "standout-vehicles",
+   "id": "465b6f59"
+  },
+  {
+   "name": "Ghosts Exposed Parkland",
+   "for": null,
+   "district": "Capri",
+   "districtId": "capri",
+   "cat": "standout-vehicles",
+   "id": "e6232e21"
+  },
+  {
+   "name": "Glitterbomb APOC",
+   "for": null,
+   "district": "Belville",
+   "districtId": "belville",
+   "cat": "standout-vehicles",
+   "id": "1f1989a5"
+  },
+  {
+   "name": "Gunrunner Kamacho",
+   "for": null,
+   "district": "Balsero",
+   "districtId": "balsero",
+   "cat": "standout-vehicles",
+   "id": "e402423a"
+  },
+  {
+   "name": "Hornet Growler",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "standout-vehicles",
+   "id": "a0995fb4"
+  },
+  {
+   "name": "Independence Boomazoom",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "standout-vehicles",
+   "id": "2009d028"
+  },
+  {
+   "name": "Interdimensional Youga",
+   "for": null,
+   "district": "Lummox County",
+   "districtId": "lummox-county",
+   "cat": "standout-vehicles",
+   "id": "8a014412"
+  },
+  {
+   "name": "Kinetic Dominator",
+   "for": null,
+   "district": "Rockridge",
+   "districtId": "rockridge",
+   "cat": "standout-vehicles",
+   "id": "3ff6eb27"
+  },
+  {
+   "name": "Lowrider Boomazoom",
+   "for": null,
+   "district": "Waning Sands",
+   "districtId": "waning-sands",
+   "cat": "standout-vehicles",
+   "id": "910b9ae0"
+  },
+  {
+   "name": "Malibu Zombie Bobber",
+   "for": null,
+   "district": "",
+   "districtId": null,
+   "cat": "standout-vehicles",
+   "id": "0c01c8ce"
+  },
+  {
+   "name": "Memorial Sanchez",
+   "for": null,
+   "district": "Waning Sands",
+   "districtId": "waning-sands",
+   "cat": "standout-vehicles",
+   "id": "7682e0e6"
+  },
+  {
+   "name": "Mojito Tempesta",
+   "for": null,
+   "district": "Tequesta Retreat",
+   "districtId": "tequesta-retreat",
+   "cat": "standout-vehicles",
+   "id": "326169fc"
+  },
+  {
+   "name": "Monarch Avarus",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "standout-vehicles",
+   "id": "32384ec8"
+  },
+  {
+   "name": "Nightlight Schafter",
+   "for": null,
+   "district": "Little Cuba",
+   "districtId": "little-cuba",
+   "cat": "standout-vehicles",
+   "id": "96aadadc"
+  },
+  {
+   "name": "Ocelot Jugular",
+   "for": null,
+   "district": "Waning Sands",
+   "districtId": "waning-sands",
+   "cat": "standout-vehicles",
+   "id": "2aa757a2"
+  },
+  {
+   "name": "Ocelot Jugular",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "standout-vehicles",
+   "id": "fac5a8d7"
+  },
+  {
+   "name": "Old Glory Caracara",
+   "for": null,
+   "district": "Allied Crystal",
+   "districtId": "allied-crystal",
+   "cat": "standout-vehicles",
+   "id": "9d9b91d0"
+  },
+  {
+   "name": "'97 Penumbra FF",
+   "for": null,
+   "district": "Rialto Islands",
+   "districtId": "rialto-islands",
+   "cat": "standout-vehicles",
+   "id": "a98e42bd"
+  },
+  {
+   "name": "Pink Gin Tulip",
+   "for": null,
+   "district": "La Perle",
+   "districtId": "la-perle",
+   "cat": "standout-vehicles",
+   "id": "6cb2ba4b"
+  },
+  {
+   "name": "Pop Art Cypher",
+   "for": null,
+   "district": "Bayside",
+   "districtId": "bayside",
+   "cat": "standout-vehicles",
+   "id": "9d7ca17f"
+  },
+  {
+   "name": "Purple Drank Emerus",
+   "for": null,
+   "district": "Vice-Dale County",
+   "districtId": "vice-dale-county",
+   "cat": "standout-vehicles",
+   "id": "d6c80e39"
+  },
+  {
+   "name": "Queen Bee Paragon",
+   "for": null,
+   "district": "Vinewood Beach",
+   "districtId": null,
+   "cat": "standout-vehicles",
+   "id": "c78e26e8"
+  },
+  {
+   "name": "Raul's Tempesta",
+   "for": null,
+   "district": "Balsero",
+   "districtId": "balsero",
+   "cat": "standout-vehicles",
+   "id": "e667c959"
+  },
+  {
+   "name": "Revenant Gauntlet",
+   "for": null,
+   "district": "Kelly County",
+   "districtId": "kelly-county",
+   "cat": "standout-vehicles",
+   "id": "5d1891e2"
+  },
+  {
+   "name": "Royal Ruby Emerus",
+   "for": null,
+   "district": "Rialto Islands",
+   "districtId": "rialto-islands",
+   "cat": "standout-vehicles",
+   "id": "0921f28e"
+  },
+  {
+   "name": "Seafoam Picador",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "standout-vehicles",
+   "id": "af6da473"
+  },
+  {
+   "name": "Searing Zombie Bobber",
+   "for": null,
+   "district": "Leonard County",
+   "districtId": "leonard-county",
+   "cat": "standout-vehicles",
+   "id": "114b54e2"
+  },
+  {
+   "name": "Shining Sea Squalo",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "f4b5f709"
+  },
+  {
+   "name": "Smuggler Caracara",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "8a0addf4"
+  },
+  {
+   "name": "Spec Ops Boomazoom",
+   "for": null,
+   "district": "Kelly County",
+   "districtId": "kelly-county",
+   "cat": "standout-vehicles",
+   "id": "619b340f"
+  },
+  {
+   "name": "Springtime Sungrazer",
+   "for": null,
+   "district": "Capri",
+   "districtId": "capri",
+   "cat": "standout-vehicles",
+   "id": "c7d2122e"
+  },
+  {
+   "name": "Stockyard Speedshop Rentals",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "standout-vehicles",
+   "id": "1fa68ae7"
+  },
+  {
+   "name": "Sunrise Emperor",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "standout-vehicles",
+   "id": "eb4c9815"
+  },
+  {
+   "name": "Teniente Manana",
+   "for": null,
+   "district": "Hamlet",
+   "districtId": "hamlet",
+   "cat": "standout-vehicles",
+   "id": "ad26ac9d"
+  },
+  {
+   "name": "Thrillbilly Mud Club Rentals",
+   "for": null,
+   "district": "Kelly County",
+   "districtId": "kelly-county",
+   "cat": "standout-vehicles",
+   "id": "be98340d"
+  },
+  {
+   "name": "Trippin' Picador",
+   "for": null,
+   "district": "Kelly County",
+   "districtId": "kelly-county",
+   "cat": "standout-vehicles",
+   "id": "0ba95116"
+  },
+  {
+   "name": "Truth & Justice Caracara",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "55b2beaf"
+  },
+  {
+   "name": "Verdant Buccaneer",
+   "for": null,
+   "district": "Lummox County",
+   "districtId": "lummox-county",
+   "cat": "standout-vehicles",
+   "id": "7098adb5"
+  },
+  {
+   "name": "Yesteryear Boomazoom",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "standout-vehicles",
+   "id": "3c46c421"
+  }
+ ],
+ "wishlist": [
+  {
+   "name": "Annis Hellion",
+   "for": "Moses",
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "contact-cars",
+   "id": "ec1f859c"
+  },
+  {
+   "name": "Ascot Paragon",
+   "for": "Randy",
+   "district": "Leonard County",
+   "districtId": "leonard-county",
+   "cat": "contact-cars",
+   "id": "615dc903"
+  },
+  {
+   "name": "'77 BF Bandito",
+   "for": "Moses",
+   "district": "",
+   "districtId": null,
+   "cat": "contact-cars",
+   "id": "f03197f5"
+  },
+  {
+   "name": "Bravado Banshee",
+   "for": "Randy",
+   "district": "Southside",
+   "districtId": "southside",
+   "cat": "contact-cars",
+   "id": "76fc778d"
+  },
+  {
+   "name": "Bravado Gauntlet Hellfire",
+   "for": "Randy",
+   "district": "Hamlet",
+   "districtId": "hamlet",
+   "cat": "contact-cars",
+   "id": "5853da44"
+  },
+  {
+   "name": "'82 Canis Crawler",
+   "for": "Moses",
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "contact-cars",
+   "id": "38143235"
+  },
+  {
+   "name": "'74 Declasse Vamos",
+   "for": "Moses",
+   "district": "Lummox County",
+   "districtId": "lummox-county",
+   "cat": "contact-cars",
+   "id": "e398795e"
+  },
+  {
+   "name": "Declasse Yosemite 1500",
+   "for": "Moses",
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "contact-cars",
+   "id": "78567199"
+  },
+  {
+   "name": "Granforma Zorrusso",
+   "for": "Randy",
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "contact-cars",
+   "id": "f48e0726"
+  },
+  {
+   "name": "Invetero Coquette D10",
+   "for": "Randy",
+   "district": "Vice-Dale County",
+   "districtId": "vice-dale-county",
+   "cat": "contact-cars",
+   "id": "26e59898"
+  },
+  {
+   "name": "'85 Karin Futo",
+   "for": "Moses",
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "contact-cars",
+   "id": "b6bf3a6d"
+  },
+  {
+   "name": "'96 Pegassi Infernus",
+   "for": "Randy",
+   "district": "Crosstown",
+   "districtId": "crosstown",
+   "cat": "contact-cars",
+   "id": "ac80d330"
+  },
+  {
+   "name": "Pegassi Tempesta",
+   "for": "Randy",
+   "district": "Lummox County",
+   "districtId": "lummox-county",
+   "cat": "contact-cars",
+   "id": "1191f448"
+  },
+  {
+   "name": "Pegassi Vitello",
+   "for": "Randy",
+   "district": "Vinewood Beach",
+   "districtId": null,
+   "cat": "contact-cars",
+   "id": "d0d24c95"
+  },
+  {
+   "name": "Piccia Furia",
+   "for": "Randy",
+   "district": "",
+   "districtId": null,
+   "cat": "contact-cars",
+   "id": "0d210b26"
+  },
+  {
+   "name": "Western Nightblade",
+   "for": "Moses",
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "contact-cars",
+   "id": "dcee281f"
+  },
+  {
+   "name": "Wyman's Cars: Wyman's Scrapyard",
+   "for": null,
+   "district": "Mariana County",
+   "districtId": "mariana-county",
+   "cat": "contact-cars",
+   "id": "d34a5cbc"
+  }
+ ],
+ "garages": [
+  {
+   "name": "Atlantic Court Garage",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "garages",
+   "id": "f1606445"
+  },
+  {
+   "name": "Bonita Court Garage",
+   "for": null,
+   "district": "",
+   "districtId": null,
+   "cat": "garages",
+   "id": "2fdca2b0"
+  },
+  {
+   "name": "Caledonia Boulevard Garage",
+   "for": null,
+   "district": "Crosstown",
+   "districtId": "crosstown",
+   "cat": "garages",
+   "id": "acf9db93"
+  },
+  {
+   "name": "Del Rio Boulevard Garage",
+   "for": null,
+   "district": "La Perle",
+   "districtId": "la-perle",
+   "cat": "garages",
+   "id": "7360cb39"
+  },
+  {
+   "name": "Diablo Roofing",
+   "for": null,
+   "district": "Salton",
+   "districtId": "salton",
+   "cat": "garages",
+   "id": "f24807b8"
+  },
+  {
+   "name": "Domestic Timbers",
+   "for": null,
+   "district": "Balsero",
+   "districtId": "balsero",
+   "cat": "garages",
+   "id": "34304e13"
+  },
+  {
+   "name": "McClane Garage",
+   "for": null,
+   "district": "Hamlet",
+   "districtId": "hamlet",
+   "cat": "garages",
+   "id": "76dcf1af"
+  },
+  {
+   "name": "Mitchel Auto Center",
+   "for": null,
+   "district": "Kelly County",
+   "districtId": "kelly-county",
+   "cat": "garages",
+   "id": "a4a58db0"
+  },
+  {
+   "name": "NE 15th Street Garage",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "garages",
+   "id": "41d4e291"
+  },
+  {
+   "name": "Paradise Garage",
+   "for": null,
+   "district": "Mariana County",
+   "districtId": "mariana-county",
+   "cat": "garages",
+   "id": "e98f2a7b"
+  },
+  {
+   "name": "Pegassi Residences Garage",
+   "for": null,
+   "district": "Tequesta Retreat",
+   "districtId": "tequesta-retreat",
+   "cat": "garages",
+   "id": "cdce15c4"
+  },
+  {
+   "name": "Persistence Road Garage",
+   "for": null,
+   "district": "Belville",
+   "districtId": "belville",
+   "cat": "garages",
+   "id": "e6c781f4"
+  },
+  {
+   "name": "Port Gellhorn Station Garage",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "garages",
+   "id": "527d800c"
+  },
+  {
+   "name": "Scuttlebutt Drive Garage",
+   "for": null,
+   "district": "Key Lento",
+   "districtId": "key-lento",
+   "cat": "garages",
+   "id": "3b4eb904"
+  },
+  {
+   "name": "Shore Court Garage",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "garages",
+   "id": "40d46be5"
+  },
+  {
+   "name": "Southside Storage",
+   "for": null,
+   "district": "Salton",
+   "districtId": "salton",
+   "cat": "garages",
+   "id": "04dee9e1"
+  },
+  {
+   "name": "Store n' Bolt",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "garages",
+   "id": "3fe3bf84"
+  },
+  {
+   "name": "Thompson Court Garage",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "garages",
+   "id": "bc9db733"
+  },
+  {
+   "name": "Vela Rota Drive Garage",
+   "for": null,
+   "district": "Capri",
+   "districtId": "capri",
+   "cat": "garages",
+   "id": "43f8ad3e"
+  },
+  {
+   "name": "Wyatt Motors",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "garages",
+   "id": "36f93a94"
+  },
+  {
+   "name": "7th Avenue Garage",
+   "for": null,
+   "district": "Salton",
+   "districtId": "salton",
+   "cat": "garages",
+   "id": "b6f71b3a"
+  }
+ ],
+ "modshops": [
+  {
+   "name": "Capri Classic",
+   "for": null,
+   "district": "Capri",
+   "districtId": "capri",
+   "cat": "mod-shops",
+   "id": "25b40730"
+  },
+  {
+   "name": "Coastal Auto Care",
+   "for": null,
+   "district": "Key Lento",
+   "districtId": "key-lento",
+   "cat": "mod-shops",
+   "id": "bc4abcac"
+  },
+  {
+   "name": "Dirt Merchants",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "mod-shops",
+   "id": "566ccc63"
+  },
+  {
+   "name": "Euroform Automotive",
+   "for": null,
+   "district": "Little Cuba",
+   "districtId": "little-cuba",
+   "cat": "mod-shops",
+   "id": "1f100ba6"
+  },
+  {
+   "name": "Ledford Motorcycles",
+   "for": null,
+   "district": "Lummox County",
+   "districtId": "lummox-county",
+   "cat": "mod-shops",
+   "id": "cbe4fd08"
+  },
+  {
+   "name": "Lowballers Customs",
+   "for": null,
+   "district": "Balsero",
+   "districtId": "balsero",
+   "cat": "mod-shops",
+   "id": "618976ea"
+  },
+  {
+   "name": "One Eyed Willie's",
+   "for": null,
+   "district": "",
+   "districtId": null,
+   "cat": "mod-shops",
+   "id": "400a0706"
+  },
+  {
+   "name": "Rideout Customs",
+   "for": null,
+   "district": "Crosstown",
+   "districtId": "crosstown",
+   "cat": "mod-shops",
+   "id": "6163f136"
+  },
+  {
+   "name": "Stockyard Speedshop",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "mod-shops",
+   "id": "8f92e1cc"
+  },
+  {
+   "name": "Two Wheel Fury Motorsports",
+   "for": null,
+   "district": "Southside",
+   "districtId": "southside",
+   "cat": "mod-shops",
+   "id": "461fb3d8"
+  },
+  {
+   "name": "Vice Auto Customs",
+   "for": null,
+   "district": "",
+   "districtId": null,
+   "cat": "mod-shops",
+   "id": "2d17a491"
+  },
+  {
+   "name": "Vice Vinyl",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "mod-shops",
+   "id": "8d704967"
+  },
+  {
+   "name": "Wasteland Off-Road",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "mod-shops",
+   "id": "94d5d7f5"
+  },
+  {
+   "name": "Whisler Motorsport",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "mod-shops",
+   "id": "25042582"
+  }
+ ],
+ "spray": [
+  {
+   "name": "Pay 'n' Spray - Ambrosia",
+   "for": null,
+   "district": "Ambrosia",
+   "districtId": "ambrosia",
+   "cat": "pay-n-spray",
+   "id": "465efb99"
+  },
+  {
+   "name": "Pay 'n' Spray - Balsero",
+   "for": null,
+   "district": "Balsero",
+   "districtId": "balsero",
+   "cat": "pay-n-spray",
+   "id": "e2c918e3"
+  },
+  {
+   "name": "Pay 'n' Spray - Downtown",
+   "for": null,
+   "district": "Downtown",
+   "districtId": "downtown",
+   "cat": "pay-n-spray",
+   "id": "8645aeb1"
+  },
+  {
+   "name": "Pay 'n' Spray - Grassrivers",
+   "for": null,
+   "district": "Capri",
+   "districtId": "capri",
+   "cat": "pay-n-spray",
+   "id": "748b9c4e"
+  },
+  {
+   "name": "Pay 'n' Spray - Grayson",
+   "for": null,
+   "district": "Grayson",
+   "districtId": "grayson",
+   "cat": "pay-n-spray",
+   "id": "c200958c"
+  },
+  {
+   "name": "Pay 'n' Spray - Hamlet",
+   "for": null,
+   "district": "Hamlet",
+   "districtId": "hamlet",
+   "cat": "pay-n-spray",
+   "id": "5354547c"
+  },
+  {
+   "name": "Pay 'n' Spray - Key Lento",
+   "for": null,
+   "district": "Key Lento",
+   "districtId": "key-lento",
+   "cat": "pay-n-spray",
+   "id": "84eeec2a"
+  },
+  {
+   "name": "Pay 'n' Spray - La Perle",
+   "for": null,
+   "district": "La Perle",
+   "districtId": "la-perle",
+   "cat": "pay-n-spray",
+   "id": "45a8791a"
+  },
+  {
+   "name": "Pay 'n' Spray - Millport",
+   "for": null,
+   "district": "Millport",
+   "districtId": "millport",
+   "cat": "pay-n-spray",
+   "id": "77030759"
+  },
+  {
+   "name": "Pay 'n' Spray - Ocean Beach",
+   "for": null,
+   "district": "Ocean Beach",
+   "districtId": "ocean-beach",
+   "cat": "pay-n-spray",
+   "id": "3a25c44c"
+  },
+  {
+   "name": "Pay 'n' Spray - Port Gellhorn",
+   "for": null,
+   "district": "Port Gellhorn",
+   "districtId": "port-gellhorn",
+   "cat": "pay-n-spray",
+   "id": "e5849b02"
+  },
+  {
+   "name": "Pay 'n' Spray - Salton",
+   "for": null,
+   "district": "Southside",
+   "districtId": "southside",
+   "cat": "pay-n-spray",
+   "id": "1707d7b1"
+  },
+  {
+   "name": "Pay 'n' Spray - Southwind",
+   "for": null,
+   "district": "Southwind",
+   "districtId": "southwind",
+   "cat": "pay-n-spray",
+   "id": "0c7905f3"
+  },
+  {
+   "name": "Pay 'n' Spray - Stockyard",
+   "for": null,
+   "district": "Stockyard",
+   "districtId": "stockyard",
+   "cat": "pay-n-spray",
+   "id": "73230983"
+  },
+  {
+   "name": "Pay 'n' Spray - Waning Sands",
+   "for": null,
+   "district": "Waning Sands",
+   "districtId": "waning-sands",
+   "cat": "pay-n-spray",
+   "id": "61bb5747"
+  },
+  {
+   "name": "Pay 'n' Spray - Washington Beach",
+   "for": null,
+   "district": "",
+   "districtId": null,
+   "cat": "pay-n-spray",
+   "id": "3542e15e"
+  },
+  {
+   "name": "Pay 'n' Spray - Watson Bay",
+   "for": null,
+   "district": "Watson Bay",
+   "districtId": "watson-bay",
+   "cat": "pay-n-spray",
+   "id": "8e0eae81"
+  },
+  {
+   "name": "Pay 'n' Spray - Waxman Island",
+   "for": null,
+   "district": "Vice-Dale County",
+   "districtId": "vice-dale-county",
+   "cat": "pay-n-spray",
+   "id": "3edf8745"
+  },
+  {
+   "name": "Pay 'n' Spray - West Vice-Dale County",
+   "for": null,
+   "district": "",
+   "districtId": null,
+   "cat": "pay-n-spray",
+   "id": "80fe4274"
+  }
+ ]
+}

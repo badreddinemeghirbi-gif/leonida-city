@@ -1,0 +1,557 @@
+[
+ {
+  "group": "Collectibles",
+  "color": "#FF1493",
+  "cats": [
+   {
+    "slug": "murals",
+    "name": "1010 murals",
+    "count": 5
+   },
+   {
+    "slug": "ahol-street-art",
+    "name": "Ahol street art",
+    "count": 112
+   },
+   {
+    "slug": "book-swaps",
+    "name": "Book swaps",
+    "count": 7
+   },
+   {
+    "slug": "cocaine-flamingos",
+    "name": "Cocaine flamingos",
+    "count": 123
+   },
+   {
+    "slug": "doubloons",
+    "name": "Doubloons",
+    "count": 99
+   },
+   {
+    "slug": "kenton-treasures",
+    "name": "Kenton's treasures",
+    "count": 7
+   },
+   {
+    "slug": "luxury-watches",
+    "name": "Luxury watches",
+    "count": 12
+   },
+   {
+    "slug": "reading",
+    "name": "Magazines, books and comics",
+    "count": 92
+   },
+   {
+    "slug": "meditations",
+    "name": "Meditation spots",
+    "count": 11
+   },
+   {
+    "slug": "meteorites",
+    "name": "Meteorites",
+    "count": 304
+   },
+   {
+    "slug": "scoop-containers",
+    "name": "SCOOP containers",
+    "count": 304
+   },
+   {
+    "slug": "style-magazines",
+    "name": "Style magazines",
+    "count": 28
+   },
+   {
+    "slug": "tattoo-magazines",
+    "name": "Tattoo magazines",
+    "count": 17
+   },
+   {
+    "slug": "underwater",
+    "name": "Underwater discoveries",
+    "count": 33
+   },
+   {
+    "slug": "playlists",
+    "name": "Unique playlists",
+    "count": 7
+   },
+   {
+    "slug": "waink-scans",
+    "name": "WAiNK scans",
+    "count": 108
+   }
+  ]
+ },
+ {
+  "group": "Collectible cards",
+  "color": "#ff7ad9",
+  "cats": [
+   {
+    "slug": "cards-hooker",
+    "name": "America's Next Top Hooker",
+    "count": 24
+   },
+   {
+    "slug": "cards-bywrestling",
+    "name": "Backyard Wrestling",
+    "count": 12
+   },
+   {
+    "slug": "cards-delights",
+    "name": "Delights dancers",
+    "count": 18
+   },
+   {
+    "slug": "cards-eduni",
+    "name": "Ed Comics Universe",
+    "count": 36
+   },
+   {
+    "slug": "cards-jack-of-hearts",
+    "name": "Jack of Hearts dancers",
+    "count": 36
+   },
+   {
+    "slug": "cards-penetrators",
+    "name": "Liberty City Penetrators",
+    "count": 24
+   },
+   {
+    "slug": "cards-swingers",
+    "name": "Liberty City Swingers",
+    "count": 24
+   },
+   {
+    "slug": "cards-wrath",
+    "name": "Liberty City Wrath",
+    "count": 24
+   },
+   {
+    "slug": "cards-corkers",
+    "name": "Los Santos Corkers",
+    "count": 24
+   },
+   {
+    "slug": "cards-panic",
+    "name": "Los Santos Panic",
+    "count": 24
+   },
+   {
+    "slug": "cards-pounders",
+    "name": "Los Santos Pounders",
+    "count": 24
+   },
+   {
+    "slug": "cards-nine1nine",
+    "name": "NINE1NINE dancers",
+    "count": 36
+   },
+   {
+    "slug": "cards-amhero",
+    "name": "Right Wing America's Hero",
+    "count": 37
+   },
+   {
+    "slug": "cards-ratface",
+    "name": "The Legends of Ratface",
+    "count": 36
+   },
+   {
+    "slug": "cards-clubfutbol",
+    "name": "Vice City Club de Futbol",
+    "count": 30
+   },
+   {
+    "slug": "cards-flamingos",
+    "name": "Vice City Flamingos",
+    "count": 24
+   },
+   {
+    "slug": "cards-manatees",
+    "name": "Vice City Manatees",
+    "count": 24
+   },
+   {
+    "slug": "cards-narcos",
+    "name": "Vice City Narcos",
+    "count": 24
+   }
+  ]
+ },
+ {
+  "group": "Activities",
+  "color": "#00FFFF",
+  "cats": [
+   {
+    "slug": "arcade",
+    "name": "Arcade machines",
+    "count": 31
+   },
+   {
+    "slug": "basketball",
+    "name": "Basketball hoops",
+    "count": 100
+   },
+   {
+    "slug": "car-meets",
+    "name": "Car meets",
+    "count": 7
+   },
+   {
+    "slug": "easter-eggs",
+    "name": "Easter eggs and mysteries",
+    "count": 31
+   },
+   {
+    "slug": "fishing",
+    "name": "Fishing spots",
+    "count": 34
+   },
+   {
+    "slug": "golf",
+    "name": "Golf courses",
+    "count": 2
+   },
+   {
+    "slug": "gyms",
+    "name": "Gyms",
+    "count": 10
+   },
+   {
+    "slug": "mini-golf",
+    "name": "Mini golf",
+    "count": 3
+   },
+   {
+    "slug": "pool",
+    "name": "Pool tables",
+    "count": 36
+   },
+   {
+    "slug": "random-events",
+    "name": "Random events",
+    "count": 501
+   },
+   {
+    "slug": "rare-animals",
+    "name": "Rare animals",
+    "count": 2
+   },
+   {
+    "slug": "shooting-ranges",
+    "name": "Shooting ranges",
+    "count": 15
+   },
+   {
+    "slug": "unique-weapons",
+    "name": "Unique weapons",
+    "count": 3
+   }
+  ]
+ },
+ {
+  "group": "Stunts and races",
+  "color": "#b44dff",
+  "cats": [
+   {
+    "slug": "base-jumps",
+    "name": "BASE jumps",
+    "count": 25
+   },
+   {
+    "slug": "knife-flights",
+    "name": "Knife flights",
+    "count": 40
+   },
+   {
+    "slug": "race-challenges",
+    "name": "Race challenges",
+    "count": 13
+   },
+   {
+    "slug": "races",
+    "name": "Races",
+    "count": 32
+   },
+   {
+    "slug": "stunt-jumps",
+    "name": "Stunt jumps",
+    "count": 130
+   },
+   {
+    "slug": "drone-races",
+    "name": "Top Fun drone races",
+    "count": 41
+   },
+   {
+    "slug": "under-the-bridge",
+    "name": "Under the bridges",
+    "count": 202
+   }
+  ]
+ },
+ {
+  "group": "Crime",
+  "color": "#ff4d4d",
+  "cats": [
+   {
+    "slug": "banks",
+    "name": "Banks",
+    "count": 21
+   },
+   {
+    "slug": "contacts",
+    "name": "Contacts",
+    "count": 10
+   },
+   {
+    "slug": "criminal-compounds",
+    "name": "Criminal compounds",
+    "count": 13
+   },
+   {
+    "slug": "illegal-operations",
+    "name": "Illegal operations",
+    "count": 27
+   },
+   {
+    "slug": "jewelry-stores",
+    "name": "Jewelry stores",
+    "count": 20
+   },
+   {
+    "slug": "pawn-shops",
+    "name": "Pawn shops",
+    "count": 21
+   },
+   {
+    "slug": "payday-loans",
+    "name": "Payday loans",
+    "count": 7
+   },
+   {
+    "slug": "safes",
+    "name": "Safes",
+    "count": 342
+   },
+   {
+    "slug": "towable-atms",
+    "name": "Towable ATMs",
+    "count": 128
+   }
+  ]
+ },
+ {
+  "group": "Cars and travel",
+  "color": "#ffd166",
+  "cats": [
+   {
+    "slug": "bus-stops",
+    "name": "Bus stops",
+    "count": 408
+   },
+   {
+    "slug": "car-washes",
+    "name": "Car washes",
+    "count": 6
+   },
+   {
+    "slug": "contact-cars",
+    "name": "Cars for Randy, Moses and Wyman",
+    "count": 17
+   },
+   {
+    "slug": "ev-chargers",
+    "name": "EV chargers",
+    "count": 126
+   },
+   {
+    "slug": "ferry-terminals",
+    "name": "Ferry terminals",
+    "count": 2
+   },
+   {
+    "slug": "garages",
+    "name": "Garages",
+    "count": 21
+   },
+   {
+    "slug": "gas-stations",
+    "name": "Gas stations",
+    "count": 57
+   },
+   {
+    "slug": "mod-shops",
+    "name": "Mod shops",
+    "count": 14
+   },
+   {
+    "slug": "pay-n-spray",
+    "name": "Pay 'n' Spray",
+    "count": 19
+   },
+   {
+    "slug": "standout-vehicles",
+    "name": "Standout vehicles",
+    "count": 68
+   },
+   {
+    "slug": "train-stations",
+    "name": "Train stations",
+    "count": 25
+   }
+  ]
+ },
+ {
+  "group": "Shops and services",
+  "color": "#4dff9a",
+  "cats": [
+   {
+    "slug": "atms",
+    "name": "ATMs",
+    "count": 210
+   },
+   {
+    "slug": "convenience-stores",
+    "name": "Convenience stores",
+    "count": 78
+   },
+   {
+    "slug": "electronics",
+    "name": "Electronics stores",
+    "count": 18
+   },
+   {
+    "slug": "gun-stores",
+    "name": "Gun stores",
+    "count": 25
+   },
+   {
+    "slug": "barbers",
+    "name": "Hair and beauty",
+    "count": 18
+   },
+   {
+    "slug": "liquor-stores",
+    "name": "Liquor stores",
+    "count": 14
+   },
+   {
+    "slug": "tattoos",
+    "name": "Tattoo parlors",
+    "count": 11
+   }
+  ]
+ },
+ {
+  "group": "Food and drink",
+  "color": "#ff9f43",
+  "cats": [
+   {
+    "slug": "bars-clubs",
+    "name": "Bars and clubs",
+    "count": 144
+   },
+   {
+    "slug": "cafes",
+    "name": "Cafes and takeout",
+    "count": 103
+   },
+   {
+    "slug": "fast-food",
+    "name": "Fast food",
+    "count": 23
+   },
+   {
+    "slug": "street-food",
+    "name": "Street food and kiosks",
+    "count": 122
+   }
+  ]
+ },
+ {
+  "group": "Clothing and shoe stores",
+  "color": "#7aa7ff",
+  "cats": [
+   {
+    "slug": "casual-street",
+    "name": "Casual & Street stores",
+    "count": 17
+   },
+   {
+    "slug": "footwear",
+    "name": "Footwear stores",
+    "count": 17
+   },
+   {
+    "slug": "formal",
+    "name": "Formal stores",
+    "count": 10
+   },
+   {
+    "slug": "souvenir-swimwear",
+    "name": "Souvenir & Swimwear stores",
+    "count": 24
+   },
+   {
+    "slug": "sportswear",
+    "name": "Sportswear stores",
+    "count": 11
+   },
+   {
+    "slug": "thrift",
+    "name": "Thrift stores",
+    "count": 5
+   }
+  ]
+ },
+ {
+  "group": "Landmarks",
+  "color": "#5b6b8f",
+  "cats": [
+   {
+    "slug": "airports",
+    "name": "Airports",
+    "count": 11
+   },
+   {
+    "slug": "marinas",
+    "name": "Marinas",
+    "count": 10
+   },
+   {
+    "slug": "landmark-named",
+    "name": "Named buildings",
+    "count": 776
+   },
+   {
+    "slug": "public-services",
+    "name": "Police, hospitals and prisons",
+    "count": 9
+   },
+   {
+    "slug": "landmark-real",
+    "name": "Real-life places",
+    "count": 2013
+   },
+   {
+    "slug": "safehouses",
+    "name": "Safehouses",
+    "count": 5
+   },
+   {
+    "slug": "sights",
+    "name": "Sights",
+    "count": 13
+   },
+   {
+    "slug": "landmark-unnamed",
+    "name": "Unnamed buildings",
+    "count": 2207
+   }
+  ]
+ }
+]

@@ -1,112 +1,88 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { useStore } from '@/store/useStore';
+import { useEffect, useMemo, useState } from 'react';
+import { motion } from 'framer-motion';
 
+export interface Chapter { n: number; name: string; hub: string }
 export interface Mission {
   id: string;
+  number: number;
   name: string;
-  chapter: string;
-  givenBy?: string;
-  location?: string;
-  summary: string;
-  objectives: string[];
-  goldMedal?: string[];
-  unlocks?: string;
-  verified: boolean;
+  chapter: number;
+  character: string;
+  startsAt: string;
+  district: string | null;
+}
+export interface Strangers { character: string; chapter: number; note: string | null; missions: string[] }
+
+const DONE_KEY = 'leonida-missions-done';
+const SHIELD_KEY = 'leonida-spoiler-shield';
+
+function who(c: string) {
+  if (c.startsWith('Jason') && !c.includes('Lucia')) return { label: c, color: '#00FFFF' };
+  if (c.startsWith('Lucia') && !c.includes('Jason')) return { label: c, color: '#FF1493' };
+  return { label: c, color: '#b44dff' };
 }
 
 export default function MissionsBrowser({
-  status,
   chapters,
   missions,
-  lastUpdated,
+  strangers,
 }: {
-  status: string;
-  chapters: string[];
+  chapters: Chapter[];
   missions: Mission[];
-  lastUpdated: string;
+  strangers: Strangers[];
 }) {
-  const setShowEmailModal = useStore((s) => s.setShowEmailModal);
-
-  const [chapter, setChapter] = useState('All');
+  const [done, setDone] = useState<Set<string>>(new Set());
+  const [shield, setShield] = useState(1);
   const [query, setQuery] = useState('');
-  const [open, setOpen] = useState<string | null>(null);
-  const [spoilers, setSpoilers] = useState(false);
+  const [character, setCharacter] = useState<'All' | 'Jason' | 'Lucia' | 'Both'>('All');
+  const [hydrated, setHydrated] = useState(false);
+
+  useEffect(() => {
+    try {
+      const d = new Set<string>(JSON.parse(localStorage.getItem(DONE_KEY) ?? '[]'));
+      setDone(d);
+      const saved = Number(localStorage.getItem(SHIELD_KEY));
+      const furthest = Math.max(0, ...missions.filter((m) => d.has(m.id)).map((m) => m.chapter));
+      setShield(saved >= 1 && saved <= 6 ? saved : Math.min(5, Math.max(1, furthest)));
+    } catch {
+      /* storage blocked */
+    }
+    setHydrated(true);
+  }, [missions]);
+
+  const persist = (d: Set<string>) => {
+    try { localStorage.setItem(DONE_KEY, JSON.stringify([...d])); } catch {}
+  };
+  const toggle = (id: string) => {
+    setDone((prev) => {
+      const n = new Set(prev);
+      if (n.has(id)) n.delete(id); else n.add(id);
+      persist(n);
+      return n;
+    });
+  };
+  const setShieldSaved = (v: number) => {
+    setShield(v);
+    try { localStorage.setItem(SHIELD_KEY, String(v)); } catch {}
+  };
 
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim();
     return missions.filter((m) => {
-      if (chapter !== 'All' && m.chapter !== chapter) return false;
-      if (!q) return true;
-      return (
-        m.name.toLowerCase().includes(q) ||
-        m.summary.toLowerCase().includes(q) ||
-        (m.givenBy ?? '').toLowerCase().includes(q)
-      );
+      if (character !== 'All') {
+        if (character === 'Both' && !(m.character === 'Both' || m.character.includes('→'))) return false;
+        if (character !== 'Both' && !m.character.includes(character)) return false;
+      }
+      if (q && !`${m.name} ${m.startsAt} ${m.character}`.toLowerCase().includes(q)) return false;
+      return true;
     });
-  }, [missions, chapter, query]);
+  }, [missions, query, character]);
 
-  /* ---------- WAITING STATE ---------- */
-  if (status !== 'live' || missions.length === 0) {
-    return (
-      <div className="rounded-xl border border-[var(--cyan)]/30 p-8 text-center sm:p-12">
-        <p className="text-4xl">🎬</p>
-        <h2 className="font-display neon-text-cyan mt-5 text-xl">
-          Mission list drops the day the game does
-        </h2>
-        <p className="mx-auto mt-4 max-w-lg text-sm leading-relaxed text-[var(--muted)]">
-          Nobody knows the mission names, the order, or how the story runs —
-          because nobody has played it. Anything you read claiming otherwise
-          right now is invented.
-        </p>
-        <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-[var(--muted)]">
-          The moment GTA VI is out, this page fills up: every mission, who gives
-          it, what you have to do, gold medal requirements, and what it unlocks.
-          Played and checked, not copied from somewhere else.
-        </p>
+  const pct = Math.round((done.size / missions.length) * 100);
 
-        <div className="mx-auto mt-8 grid max-w-lg gap-3 text-left sm:grid-cols-3">
-          {[
-            ['📋', 'Full walkthroughs'],
-            ['🏅', 'Gold medal targets'],
-            ['🗺️', 'Linked to the map'],
-          ].map(([icon, label]) => (
-            <div
-              key={label}
-              className="rounded-lg border border-white/10 p-3 text-center text-xs text-white/50"
-            >
-              <span className="block text-lg">{icon}</span>
-              <span className="mt-1 block">{label}</span>
-            </div>
-          ))}
-        </div>
-
-        <button
-          onClick={() => setShowEmailModal(true)}
-          className="btn-primary animate-breathe mt-8 rounded-md px-7 py-3 text-sm"
-        >
-          🔔 Tell me when missions go live
-        </button>
-
-        <p className="mt-6 text-xs text-white/30">
-          In the meantime, explore the{' '}
-          <Link href="/map" className="text-[var(--cyan)] underline">
-            interactive map
-          </Link>{' '}
-          or read the{' '}
-          <Link href="/locations" className="text-[var(--cyan)] underline">
-            location guides
-          </Link>
-          .
-        </p>
-      </div>
-    );
-  }
-
-  /* ---------- LIVE LIST ---------- */
   const chip = (active: boolean) =>
     `rounded-full px-4 py-1.5 text-[11px] uppercase tracking-[0.15em] transition ${
       active
@@ -116,141 +92,168 @@ export default function MissionsBrowser({
 
   return (
     <>
+      {/* ---------- PROGRESS ---------- */}
+      <div className="glass mb-6 rounded-xl border border-white/12 p-5">
+        <div className="flex flex-wrap items-end justify-between gap-3">
+          <div>
+            <p className="text-[10px] uppercase tracking-[0.25em] text-white/40">Your story progress</p>
+            <p className="font-display mt-1 text-3xl font-bold text-white">
+              {hydrated ? done.size : 0}
+              <span className="text-lg text-white/30"> / {missions.length}</span>
+            </p>
+          </div>
+          <label className="text-xs text-white/50">
+            Spoiler shield — show up to{' '}
+            <select
+              value={shield}
+              onChange={(e) => setShieldSaved(Number(e.target.value))}
+              className="ml-1 rounded border border-white/20 bg-black px-2 py-1 text-xs text-white"
+            >
+              {chapters.map((c) => (
+                <option key={c.n} value={c.n}>Chapter {c.n}</option>
+              ))}
+              <option value={6}>Everything</option>
+            </select>
+          </label>
+        </div>
+        <div className="mt-4 h-2 overflow-hidden rounded-full bg-white/10">
+          <motion.div
+            className="h-full rounded-full"
+            style={{ background: 'linear-gradient(90deg, var(--pink), var(--cyan))' }}
+            animate={{ width: `${pct}%` }}
+          />
+        </div>
+        <p className="mt-2 text-[11px] text-white/35">Tick missions as you finish them. Saved in this browser only.</p>
+      </div>
+
+      {/* ---------- FILTERS ---------- */}
       <input
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="Search missions…"
-        className="mb-5 w-full rounded-md border border-white/15 bg-black/60 px-4 py-3 text-sm text-white outline-none transition focus:border-[var(--cyan)]"
+        placeholder="Search missions or places…"
+        className="mb-4 w-full rounded-md border border-white/15 bg-black/60 px-4 py-3 text-sm text-white outline-none focus:border-[var(--cyan)]"
       />
-
-      <div className="chip-row mb-5 flex flex-wrap gap-2">
-        <button onClick={() => setChapter('All')} className={chip(chapter === 'All')}>
-          All
-        </button>
-        {chapters.map((c) => (
-          <button key={c} onClick={() => setChapter(c)} className={chip(chapter === c)}>
-            {c}
+      <div className="chip-row mb-8 flex flex-wrap gap-2">
+        {(['All', 'Jason', 'Lucia', 'Both'] as const).map((c) => (
+          <button key={c} onClick={() => setCharacter(c)} className={chip(character === c)}>
+            {c === 'Both' ? 'Jason & Lucia' : c}
           </button>
         ))}
       </div>
 
-      <div className="mb-6 flex items-center justify-between">
-        <p className="text-xs text-white/35">
-          {filtered.length} {filtered.length === 1 ? 'mission' : 'missions'}
-          {lastUpdated && ` · updated ${lastUpdated}`}
-        </p>
-        <button
-          onClick={() => setSpoilers((s) => !s)}
-          className={`rounded-full border px-3 py-1.5 text-[10px] uppercase tracking-wider transition ${
-            spoilers
-              ? 'border-[var(--pink)] text-[var(--pink)]'
-              : 'border-white/15 text-white/40'
-          }`}
-        >
-          {spoilers ? '👁 Spoilers on' : '🙈 Spoilers hidden'}
-        </button>
-      </div>
+      {/* ---------- CHAPTERS ---------- */}
+      <div className="space-y-10">
+        {chapters.map((ch) => {
+          const list = filtered.filter((m) => m.chapter === ch.n);
+          const all = missions.filter((m) => m.chapter === ch.n);
+          const chDone = all.filter((m) => done.has(m.id)).length;
+          const hidden = ch.n > shield;
+          if (!list.length) return null;
 
-      <div className="space-y-3">
-        {filtered.map((m, i) => {
-          const isOpen = open === m.id;
           return (
-            <div
-              key={m.id}
-              className="rounded-lg border border-white/10 transition hover:border-[var(--cyan)]/50"
-            >
-              <button
-                onClick={() => setOpen(isOpen ? null : m.id)}
-                className="flex w-full items-center gap-4 p-4 text-left"
-              >
-                <span className="font-display w-8 shrink-0 text-sm text-white/25">
-                  {String(i + 1).padStart(2, '0')}
+            <section key={ch.n} id={`chapter-${ch.n}`}>
+              <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2 border-b border-white/10 pb-2">
+                <h2 className="font-display text-lg text-white">
+                  <span className="text-white/30">Chapter {ch.n} · </span>
+                  {hidden ? '••••••••' : ch.name}
+                </h2>
+                <span className="text-xs text-white/40">
+                  {ch.hub} · {chDone}/{all.length}
                 </span>
-                <span className="min-w-0 flex-1">
-                  <span className="block text-sm font-semibold text-white">{m.name}</span>
-                  <span className="mt-0.5 block text-[10px] uppercase tracking-wider text-white/35">
-                    {m.chapter}
-                    {m.givenBy && ` · ${m.givenBy}`}
-                  </span>
-                </span>
-                <span className="text-white/25">{isOpen ? '−' : '+'}</span>
-              </button>
+              </div>
 
-              <AnimatePresence>
-                {isOpen && (
-                  <motion.div
-                    initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: 'auto', opacity: 1 }}
-                    exit={{ height: 0, opacity: 0 }}
-                    className="overflow-hidden"
-                  >
-                    <div className="space-y-4 border-t border-white/10 p-4 text-sm">
-                      <p
-                        className={`leading-relaxed text-[var(--muted)] transition ${
-                          spoilers ? '' : 'blur-sm select-none'
+              {hidden ? (
+                <button
+                  onClick={() => setShieldSaved(ch.n)}
+                  className="w-full rounded-lg border border-dashed border-white/15 p-6 text-sm text-white/40 transition hover:border-[var(--pink)] hover:text-white"
+                >
+                  🙈 {all.length} missions hidden to avoid spoilers — reveal Chapter {ch.n}
+                </button>
+              ) : (
+                <ol className="space-y-2">
+                  {list.map((m) => {
+                    const w = who(m.character);
+                    const isDone = done.has(m.id);
+                    return (
+                      <li
+                        key={m.id}
+                        id={m.id}
+                        className={`flex items-center gap-3 rounded-lg border p-3 transition ${
+                          isDone ? 'border-white/5 bg-white/[0.02] opacity-60' : 'border-white/10 hover:border-white/25'
                         }`}
                       >
-                        {m.summary}
-                      </p>
-
-                      <div>
-                        <p className="mb-2 text-[10px] uppercase tracking-wider text-white/40">
-                          Objectives
-                        </p>
-                        <ul className="space-y-1.5">
-                          {m.objectives.map((o) => (
-                            <li key={o} className="ml-5 list-disc text-[var(--muted)]">
-                              {o}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      {m.goldMedal && m.goldMedal.length > 0 && (
-                        <div>
-                          <p className="mb-2 text-[10px] uppercase tracking-wider text-[var(--pink)]">
-                            🏅 Gold medal
+                        <button
+                          onClick={() => toggle(m.id)}
+                          aria-label={isDone ? `Mark ${m.name} as not done` : `Mark ${m.name} as done`}
+                          className="flex h-6 w-6 shrink-0 items-center justify-center rounded border text-xs transition"
+                          style={{
+                            borderColor: isDone ? 'var(--cyan)' : 'rgba(255,255,255,0.25)',
+                            background: isDone ? 'var(--cyan)' : 'transparent',
+                            color: '#000',
+                          }}
+                        >
+                          {isDone && '✓'}
+                        </button>
+                        <span className="font-display w-7 shrink-0 text-xs text-white/25">
+                          {String(m.number).padStart(2, '0')}
+                        </span>
+                        <div className="min-w-0 flex-1">
+                          <p className={`text-sm font-semibold ${isDone ? 'text-white/60 line-through' : 'text-white'}`}>
+                            {m.name}
                           </p>
-                          <ul className="space-y-1.5">
-                            {m.goldMedal.map((g) => (
-                              <li key={g} className="ml-5 list-disc text-[var(--muted)]">
-                                {g}
-                              </li>
-                            ))}
-                          </ul>
+                          <p className="mt-0.5 truncate text-[11px] text-white/40">
+                            {m.district ? (
+                              <Link href={`/location/${m.district}`} className="hover:text-[var(--cyan)]">
+                                📍 {m.startsAt}
+                              </Link>
+                            ) : (
+                              <>📍 {m.startsAt}</>
+                            )}
+                          </p>
                         </div>
-                      )}
-
-                      <div className="flex flex-wrap items-center gap-4 pt-1 text-xs">
-                        {m.location && (
-                          <Link
-                            href={`/location/${m.location}`}
-                            className="text-[var(--cyan)] underline"
-                          >
-                            View location →
-                          </Link>
-                        )}
-                        {m.unlocks && (
-                          <span className="text-white/35">Unlocks: {m.unlocks}</span>
-                        )}
-                        {!m.verified && (
-                          <span className="text-amber-400">⚠ Unverified</span>
-                        )}
-                      </div>
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </div>
+                        <span
+                          className="hidden shrink-0 rounded-full border px-2.5 py-0.5 text-[10px] uppercase tracking-wider sm:inline"
+                          style={{ borderColor: w.color + '66', color: w.color }}
+                        >
+                          {w.label}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ol>
+              )}
+            </section>
           );
         })}
-
-        {filtered.length === 0 && (
-          <p className="py-12 text-center text-sm text-white/35">
-            Nothing matches that.
-          </p>
-        )}
       </div>
+
+      {/* ---------- STRANGERS & FREAKS ---------- */}
+      <section className="mt-16">
+        <h2 className="font-display text-xl text-white">Strangers &amp; side jobs</h2>
+        <p className="mt-2 text-sm text-[var(--muted)]">
+          Optional jobs from Leonida&apos;s locals, grouped by who hands them out and the chapter they open up in.
+        </p>
+        <div className="mt-6 grid gap-3 sm:grid-cols-2">
+          {strangers.map((s) => {
+            const hidden = s.chapter > shield;
+            return (
+              <div key={s.character} className="rounded-lg border border-white/10 p-4">
+                <div className="flex items-baseline justify-between">
+                  <p className="font-semibold text-white">{s.character}</p>
+                  <span className="text-[10px] uppercase tracking-wider text-white/35">
+                    Ch. {s.chapter}{s.note ? ` · ${s.note}` : ''}
+                  </span>
+                </div>
+                <ul className={`mt-2 space-y-1 text-xs text-[var(--muted)] ${hidden ? 'select-none blur-sm' : ''}`}>
+                  {s.missions.map((m) => (
+                    <li key={m}>• {m}</li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+      </section>
     </>
   );
 }

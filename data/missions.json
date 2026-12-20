@@ -1,27 +1,990 @@
 {
-  "status": "pending",
-  "lastUpdated": "",
-  "note": "Set status to 'live' once real mission data exists. While it's 'pending' the page shows the waiting state.",
-  "chapters": ["Prologue", "Chapter 1", "Chapter 2", "Chapter 3", "Finale", "Side Missions", "Strangers"],
-  "missions": [
-    {
-      "id": "example-delete-me",
-      "name": "EXAMPLE — delete this entry",
-      "chapter": "Chapter 1",
-      "givenBy": "Who hands you the job",
-      "location": "starfish-island",
-      "summary": "One or two sentences on what happens, spoiler-light.",
-      "objectives": [
-        "First objective",
-        "Second objective"
-      ],
-      "goldMedal": [
-        "Time: finish under 4:30",
-        "Accuracy: 70%",
-        "Headshots: 8"
-      ],
-      "unlocks": "What becomes available afterwards",
-      "verified": false
-    }
-  ]
+ "status": "live",
+ "lastUpdated": "December 2026",
+ "chapters": [
+  {
+   "n": 1,
+   "name": "Just Like Paradise",
+   "hub": "Leonida Keys"
+  },
+  {
+   "n": 2,
+   "name": "Paradise Lost",
+   "hub": "Port Gellhorn"
+  },
+  {
+   "n": 3,
+   "name": "Tits, Ass, Drug Money",
+   "hub": "Vice City"
+  },
+  {
+   "n": 4,
+   "name": "Vice City, Baby",
+   "hub": "Vice City"
+  },
+  {
+   "n": 5,
+   "name": "Top of the World, Ma",
+   "hub": "Vice City & Leonida"
+  }
+ ],
+ "missions": [
+  {
+   "id": "prologue",
+   "number": 1,
+   "name": "Prologue",
+   "chapter": 1,
+   "character": "Lucia",
+   "startsAt": "Hamlet Correctional Facility",
+   "district": "hamlet"
+  },
+  {
+   "id": "gone-fishing",
+   "number": 2,
+   "name": "Gone Fishing",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Cal's boat",
+   "district": null
+  },
+  {
+   "id": "gear-up",
+   "number": 3,
+   "name": "Gear Up",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Chuck's Tackle & Shot, Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "just-a-scratch",
+   "number": 4,
+   "name": "Just a Scratch",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Joey's mod shop, Coastal Auto Care",
+   "district": null
+  },
+  {
+   "id": "lab-fees",
+   "number": 5,
+   "name": "Lab Fees",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Moonstone Boutique, Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "unwanted-attention",
+   "number": 6,
+   "name": "Unwanted Attention",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Cal's fishing spot by the highway bridge, the Keys",
+   "district": null
+  },
+  {
+   "id": "pipework",
+   "number": 7,
+   "name": "Pipework",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "hey-arnold",
+   "number": 8,
+   "name": "Hey Arnold!",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "island-dreams",
+   "number": 9,
+   "name": "Island Dreams",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "feng-shui",
+   "number": 10,
+   "name": "Feng Shui",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Jason's house, Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "coming-home",
+   "number": 11,
+   "name": "Coming Home",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Hamlet",
+   "district": "hamlet"
+  },
+  {
+   "id": "buck-me",
+   "number": 12,
+   "name": "Buck Me",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "clean-up-after-donnie",
+   "number": 13,
+   "name": "Clean Up After Donnie",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Fishing spot west of Hamlet",
+   "district": "hamlet"
+  },
+  {
+   "id": "down-to-earth",
+   "number": 14,
+   "name": "Down to Earth",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "clear-skies",
+   "number": 15,
+   "name": "Clear Skies",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Sherwin Boatworks, Southwind",
+   "district": "southwind"
+  },
+  {
+   "id": "day-release",
+   "number": 16,
+   "name": "Day Release",
+   "chapter": 1,
+   "character": "Jason → Lucia",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "swamped",
+   "number": 17,
+   "name": "Swamped",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "don-gone",
+   "number": 18,
+   "name": "Don Gone",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "recalibration",
+   "number": 19,
+   "name": "Recalibration",
+   "chapter": 1,
+   "character": "Jason",
+   "startsAt": "Jason's house, Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "tourist-trap",
+   "number": 20,
+   "name": "Tourist Trap",
+   "chapter": 1,
+   "character": "Jason → Lucia",
+   "startsAt": "Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "home-sweet-home",
+   "number": 21,
+   "name": "Home Sweet Home",
+   "chapter": 1,
+   "character": "Lucia",
+   "startsAt": "Jason's house, Key Lento",
+   "district": "key-lento"
+  },
+  {
+   "id": "discharge-time",
+   "number": 22,
+   "name": "Discharge Time",
+   "chapter": 1,
+   "character": "Lucia → Jason",
+   "startsAt": "Vice City Hospital",
+   "district": null
+  },
+  {
+   "id": "whats-in-the-bag",
+   "number": 23,
+   "name": "What's in the Bag?",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "ambulance-chaser",
+   "number": 24,
+   "name": "Ambulance Chaser",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "just-moved-in",
+   "number": 25,
+   "name": "Just Moved In",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "girls-trip",
+   "number": 26,
+   "name": "Girls' Trip",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "moses",
+   "number": 27,
+   "name": "Moses",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Port Gellhorn, Kelly County",
+   "district": "port-gellhorn"
+  },
+  {
+   "id": "daily-driver",
+   "number": 28,
+   "name": "Daily Driver",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Port Gellhorn, Kelly County",
+   "district": "port-gellhorn"
+  },
+  {
+   "id": "slam-dunk",
+   "number": 29,
+   "name": "Slam Dunk",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Dunk's Trailer, Port Gellhorn",
+   "district": "port-gellhorn"
+  },
+  {
+   "id": "breakfast-run",
+   "number": 30,
+   "name": "Breakfast Run",
+   "chapter": 2,
+   "character": "Lucia",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "coffee-break",
+   "number": 31,
+   "name": "Coffee Break",
+   "chapter": 2,
+   "character": "Jason",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "afternoon-delight",
+   "number": 32,
+   "name": "Afternoon Delight",
+   "chapter": 2,
+   "character": "Both",
+   "startsAt": "Port Gellhorn, Kelly County",
+   "district": "port-gellhorn"
+  },
+  {
+   "id": "checking-out",
+   "number": 33,
+   "name": "Checking Out",
+   "chapter": 2,
+   "character": "Both",
+   "startsAt": "Starlet Motel, Kelly County",
+   "district": "kelly-county"
+  },
+  {
+   "id": "welcome-to-vice-city",
+   "number": 34,
+   "name": "Welcome to Vice City",
+   "chapter": 3,
+   "character": "Jason",
+   "startsAt": "Highway into Vice City",
+   "district": null
+  },
+  {
+   "id": "dealers-choice",
+   "number": 35,
+   "name": "Dealer's Choice",
+   "chapter": 3,
+   "character": "Jason",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "meet-the-heders",
+   "number": 36,
+   "name": "Meet the Heders",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Bayside, Vice City",
+   "district": "bayside"
+  },
+  {
+   "id": "dubious-provenance",
+   "number": 37,
+   "name": "Dubious Provenance",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Bayside, Vice City",
+   "district": "bayside"
+  },
+  {
+   "id": "mami-knows-best",
+   "number": 38,
+   "name": "Mami Knows Best",
+   "chapter": 3,
+   "character": "Lucia",
+   "startsAt": "Peacock Bay, Vice City",
+   "district": "peacock-bay"
+  },
+  {
+   "id": "south-leonida-real-estate",
+   "number": 39,
+   "name": "South Leonida Real Estate",
+   "chapter": 3,
+   "character": "Lucia",
+   "startsAt": "Hamlet, Mariana County",
+   "district": "mariana-county"
+  },
+  {
+   "id": "tyrone",
+   "number": 40,
+   "name": "Tyrone",
+   "chapter": 3,
+   "character": "Jason",
+   "startsAt": "Tyrone's apartment block",
+   "district": "la-perle"
+  },
+  {
+   "id": "here-kitty-kitty",
+   "number": 41,
+   "name": "Here, Kitty Kitty",
+   "chapter": 3,
+   "character": "Jason",
+   "startsAt": "Tyrone's apartment",
+   "district": "la-perle"
+  },
+  {
+   "id": "car-service",
+   "number": 42,
+   "name": "Car Service",
+   "chapter": 3,
+   "character": "Lucia",
+   "startsAt": "Chop shop in Salton, Vice City",
+   "district": "salton"
+  },
+  {
+   "id": "top-billing",
+   "number": 43,
+   "name": "Top Billing",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "boobie-time",
+   "number": 44,
+   "name": "Boobie Time",
+   "chapter": 3,
+   "character": "Jason",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "first-impressions",
+   "number": 45,
+   "name": "First Impressions",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Waxman Island, Vice Beach",
+   "district": null
+  },
+  {
+   "id": "caught-slipping",
+   "number": 46,
+   "name": "Caught Slipping",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Bayside, Vice City",
+   "district": "bayside"
+  },
+  {
+   "id": "crosstown-traffic",
+   "number": 47,
+   "name": "Crosstown Traffic",
+   "chapter": 3,
+   "character": "Jason → Both",
+   "startsAt": "Docks in La Perle, Vice City",
+   "district": "la-perle"
+  },
+  {
+   "id": "credit-check",
+   "number": 48,
+   "name": "Credit Check",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "steal-the-zorrusso-for-randy",
+   "number": 49,
+   "name": "Steal the Zorrusso for Randy",
+   "chapter": 3,
+   "character": "Jason or Lucia",
+   "startsAt": "Hathaway Apartments garage, Ocean Beach",
+   "district": "ocean-beach"
+  },
+  {
+   "id": "sinfrontera-national-bank",
+   "number": 50,
+   "name": "Sinfrontera National Bank",
+   "chapter": 3,
+   "character": "Lucia",
+   "startsAt": "Tequesta, Vice City",
+   "district": "tequesta"
+  },
+  {
+   "id": "security-expert",
+   "number": 51,
+   "name": "Security Expert",
+   "chapter": 3,
+   "character": "Lucia",
+   "startsAt": "Estates at Lake Bonner",
+   "district": null
+  },
+  {
+   "id": "ride-or-die",
+   "number": 52,
+   "name": "Ride or Die",
+   "chapter": 3,
+   "character": "Jason",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "company-property",
+   "number": 53,
+   "name": "Company Property",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Hamlet",
+   "district": "hamlet"
+  },
+  {
+   "id": "the-missing-link",
+   "number": 54,
+   "name": "The Missing Link",
+   "chapter": 3,
+   "character": "Lucia → Jason",
+   "startsAt": "Watson Bay, Mariana County",
+   "district": "mariana-county"
+  },
+  {
+   "id": "safe-word",
+   "number": 55,
+   "name": "Safe Word",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Stockyard, Vice City",
+   "district": "stockyard"
+  },
+  {
+   "id": "cooties",
+   "number": 56,
+   "name": "Cooties",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "bricked-up",
+   "number": 57,
+   "name": "Bricked Up",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Bayside, Vice City",
+   "district": "bayside"
+  },
+  {
+   "id": "hidden-charges",
+   "number": 58,
+   "name": "Hidden Charges",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Raul's planning room",
+   "district": "stockyard"
+  },
+  {
+   "id": "the-cartel-heist",
+   "number": 59,
+   "name": "The Cartel Heist",
+   "chapter": 3,
+   "character": "Both",
+   "startsAt": "Stockyard, Vice City",
+   "district": "stockyard"
+  },
+  {
+   "id": "ocean-beach",
+   "number": 60,
+   "name": "Ocean Beach",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Bayside, Vice City",
+   "district": "bayside"
+  },
+  {
+   "id": "another-life",
+   "number": 61,
+   "name": "Another Life",
+   "chapter": 4,
+   "character": "Lucia",
+   "startsAt": "Lucia's old house (flashback)",
+   "district": null
+  },
+  {
+   "id": "company-cars",
+   "number": 62,
+   "name": "Company Cars",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Y Hotel lobby, Washington Beach",
+   "district": "washington-beach"
+  },
+  {
+   "id": "lawyer-up",
+   "number": 63,
+   "name": "Lawyer Up",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Lucretia Law Group, Downtown",
+   "district": "downtown"
+  },
+  {
+   "id": "party-hard",
+   "number": 64,
+   "name": "Party Hard",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Private jet lounge at the airport",
+   "district": "vice-city-international-airport"
+  },
+  {
+   "id": "heavy-lifting",
+   "number": 65,
+   "name": "Heavy Lifting",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "photo-shoot",
+   "number": 66,
+   "name": "Photo/Shoot",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "The Borough Condos, Tequesta",
+   "district": "tequesta"
+  },
+  {
+   "id": "making-gainz",
+   "number": 67,
+   "name": "Making Gainz",
+   "chapter": 4,
+   "character": "Lucia",
+   "startsAt": "Stockyard, Vice City",
+   "district": "stockyard"
+  },
+  {
+   "id": "watch-it",
+   "number": 68,
+   "name": "Watch It",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Washington Beach, Vice Beach",
+   "district": "washington-beach"
+  },
+  {
+   "id": "cash-injections",
+   "number": 69,
+   "name": "Cash Injections",
+   "chapter": 4,
+   "character": "Lucia",
+   "startsAt": "Ocean Beach, Vice Beach",
+   "district": "ocean-beach"
+  },
+  {
+   "id": "amateur-hour",
+   "number": 70,
+   "name": "Amateur Hour",
+   "chapter": 4,
+   "character": "Lucia",
+   "startsAt": "Washington Beach, Vice Beach",
+   "district": "washington-beach"
+  },
+  {
+   "id": "dirty-work",
+   "number": 71,
+   "name": "Dirty Work",
+   "chapter": 4,
+   "character": "Lucia → Jason",
+   "startsAt": "Raul's planning room, Stockyard",
+   "district": "stockyard"
+  },
+  {
+   "id": "too-much-baggage",
+   "number": 72,
+   "name": "Too Much Baggage",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "VCIA, Vice-Dale County",
+   "district": "vice-city-international-airport"
+  },
+  {
+   "id": "adventures-in-babysitting",
+   "number": 73,
+   "name": "Adventures in Babysitting",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Andrés de León's villa",
+   "district": null
+  },
+  {
+   "id": "fresh-evidence",
+   "number": 74,
+   "name": "Fresh Evidence",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "power-play",
+   "number": 75,
+   "name": "Power Play",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Salton, Vice City",
+   "district": "salton"
+  },
+  {
+   "id": "childs-play",
+   "number": 76,
+   "name": "Child's Play",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Megamundo, Vice City",
+   "district": null
+  },
+  {
+   "id": "headliners",
+   "number": 77,
+   "name": "Headliners",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Washington Beach, Vice Beach",
+   "district": "washington-beach"
+  },
+  {
+   "id": "close-surveillance",
+   "number": 78,
+   "name": "Close Surveillance",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Ocean Beach, Vice Beach",
+   "district": "ocean-beach"
+  },
+  {
+   "id": "delivery-method",
+   "number": 79,
+   "name": "Delivery Method",
+   "chapter": 4,
+   "character": "Jason",
+   "startsAt": "Crosstown, Vice City",
+   "district": "crosstown"
+  },
+  {
+   "id": "team-building",
+   "number": 80,
+   "name": "Team Building",
+   "chapter": 4,
+   "character": "Lucia",
+   "startsAt": "Washington Beach, Vice Beach",
+   "district": "washington-beach"
+  },
+  {
+   "id": "fully-catered",
+   "number": 81,
+   "name": "Fully Catered",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "VCIA, Vice-Dale County",
+   "district": "vice-city-international-airport"
+  },
+  {
+   "id": "vcia-takedown",
+   "number": 82,
+   "name": "VCIA Takedown",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Stockyard, Vice City",
+   "district": "stockyard"
+  },
+  {
+   "id": "sunset",
+   "number": 83,
+   "name": "Sunset",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "Washington Beach, Vice Beach",
+   "district": "washington-beach"
+  },
+  {
+   "id": "starting-from-zero",
+   "number": 84,
+   "name": "Starting From Zero",
+   "chapter": 4,
+   "character": "Both",
+   "startsAt": "A garbage barge, right after Sunset",
+   "district": null
+  },
+  {
+   "id": "bird-in-the-hand",
+   "number": 85,
+   "name": "Bird in the Hand",
+   "chapter": 5,
+   "character": "Both",
+   "startsAt": "Giorgio's tower, Vice City",
+   "district": null
+  },
+  {
+   "id": "taking-liberties",
+   "number": 86,
+   "name": "Taking Liberties",
+   "chapter": 5,
+   "character": "Jason",
+   "startsAt": "Giorgio's tower, Vice City",
+   "district": null
+  },
+  {
+   "id": "vc-baby",
+   "number": 87,
+   "name": "VC Baby",
+   "chapter": 5,
+   "character": "Jason",
+   "startsAt": "Giorgio's penthouse, keys east of VCIA",
+   "district": "vice-city-international-airport"
+  },
+  {
+   "id": "doggie-bag",
+   "number": 88,
+   "name": "Doggie Bag",
+   "chapter": 5,
+   "character": "Lucia",
+   "startsAt": "Keys east of VCIA, Vice-Dale County",
+   "district": "vice-city-international-airport"
+  },
+  {
+   "id": "operation-savage-glory",
+   "number": 89,
+   "name": "Operation Savage Glory",
+   "chapter": 5,
+   "character": "Both",
+   "startsAt": "Tequesta Retreat, Vice City",
+   "district": "tequesta-retreat"
+  },
+  {
+   "id": "protective-custody",
+   "number": 90,
+   "name": "Protective Custody",
+   "chapter": 5,
+   "character": "Both",
+   "startsAt": "Downtown, Vice City",
+   "district": "downtown"
+  },
+  {
+   "id": "the-end-of-the-road",
+   "number": 91,
+   "name": "The End of the Road",
+   "chapter": 5,
+   "character": "Both",
+   "startsAt": "The Keys",
+   "district": null
+  }
+ ],
+ "strangers": [
+  {
+   "character": "Kirk",
+   "chapter": 1,
+   "note": null,
+   "missions": [
+    "Search for the Skunk Ape",
+    "Search for Tree Effigies",
+    "Help Kirk Find Mr. Mangrove"
+   ]
+  },
+  {
+   "character": "Shirley",
+   "chapter": 1,
+   "note": null,
+   "missions": [
+    "Get Shirley's Rum",
+    "Steal the Scooter"
+   ]
+  },
+  {
+   "character": "Kenton",
+   "chapter": 1,
+   "note": null,
+   "missions": [
+    "Search the Dive Sites",
+    "Maritime Disputes"
+   ]
+  },
+  {
+   "character": "Cal",
+   "chapter": 1,
+   "note": null,
+   "missions": [
+    "Catch a Bigger Fish"
+   ]
+  },
+  {
+   "character": "Kyle",
+   "chapter": 2,
+   "note": null,
+   "missions": [
+    "Check Out McKittrick Farm",
+    "Collect Chemicals for Kyle",
+    "Buddy?"
+   ]
+  },
+  {
+   "character": "Billy",
+   "chapter": 2,
+   "note": null,
+   "missions": [
+    "Thrillbillies",
+    "Twist Wrist, Smash, Grab",
+    "Mall Rats",
+    "The Impaler",
+    "Hometown Heroes"
+   ]
+  },
+  {
+   "character": "Bret Vogel",
+   "chapter": 2,
+   "note": "Jason only",
+   "missions": [
+    "Veteran Hunted",
+    "Bret's Hunting Decks"
+   ]
+  },
+  {
+   "character": "Moses",
+   "chapter": 2,
+   "note": null,
+   "missions": [
+    "Steal Vehicles for Moses"
+   ]
+  },
+  {
+   "character": "Yago",
+   "chapter": 3,
+   "note": null,
+   "missions": [
+    "Join a Street Race",
+    "Bumper to Bumper",
+    "Race Against Yago",
+    "Brother to Brother"
+   ]
+  },
+  {
+   "character": "Andy",
+   "chapter": 3,
+   "note": "Lucia only",
+   "missions": [
+    "Climbing the Cellerichain",
+    "Pay the Cellerica Fee",
+    "Peach!",
+    "Read the Label",
+    "Puff Puff Pass"
+   ]
+  },
+  {
+   "character": "Yasmani",
+   "chapter": 3,
+   "note": null,
+   "missions": [
+    "Yasmani's Jewelry Jobs",
+    "Yasmani's ATM Jobs",
+    "Yasmani's Payday Loans Jobs",
+    "Tail the Security Van"
+   ]
+  },
+  {
+   "character": "Randy",
+   "chapter": 3,
+   "note": null,
+   "missions": [
+    "Randy's Wish List"
+   ]
+  },
+  {
+   "character": "Tyrone",
+   "chapter": 3,
+   "note": null,
+   "missions": [
+    "Take Out Kitty Litter",
+    "Spin On This"
+   ]
+  },
+  {
+   "character": "Pilot Pete",
+   "chapter": 4,
+   "note": null,
+   "missions": [
+    "The Last Mile: Passing the Torch",
+    "The Last Mile: Backseat Pilot",
+    "Pete's Deliveries"
+   ]
+  }
+ ]
 }

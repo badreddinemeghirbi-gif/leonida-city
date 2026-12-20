@@ -21,6 +21,16 @@ export interface Location {
   coordinates: { x: number; y: number };
   borderColor: string;
   glowColor: string;
+  /* Real-data fields (from the GTA6Help open dataset build) */
+  parent?: string;
+  footprint?: string;
+  game?: { x: number; y: number };
+  featured?: boolean;
+  total?: number;
+  stats?: { [group: string]: number | undefined };
+  topCategories?: { name: string; count: number }[];
+  highlights?: { [kind: string]: string[] | undefined };
+  missions?: string[];
 }
 
 export interface ChatMessage {

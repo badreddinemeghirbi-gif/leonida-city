@@ -17,26 +17,22 @@ const norm = (s: string) =>
 
 /* Extra nicknames so "the airport" or "downtown" still resolve */
 const ALIASES: Record<string, string> = {
-  airport: 'escobar-international',
-  escobar: 'escobar-international',
-  downtown: 'downtown-vice-city',
+  airport: 'vice-city-international-airport',
+  vcia: 'vice-city-international-airport',
   beach: 'ocean-beach',
   ocean: 'ocean-beach',
   starfish: 'starfish-island',
-  prawn: 'prawn-island',
-  mall: 'the-malls',
-  malls: 'the-malls',
-  harbor: 'viceport-harbor',
-  harbour: 'viceport-harbor',
-  port: 'viceport-harbor',
-  viceport: 'viceport-harbor',
+  harbor: 'port-vice-city',
+  harbour: 'port-vice-city',
+  docks: 'port-vice-city',
   washington: 'washington-beach',
-  havana: 'little-havana',
-  cuban: 'little-havana',
+  havana: 'little-cuba',
+  cuba: 'little-cuba',
+  cuban: 'little-cuba',
   golf: 'leaf-links',
-  links: 'leaf-links',
-  rockstar: 'rockstar-island',
-  point: 'vice-point',
+  keys: 'key-lento',
+  gellhorn: 'port-gellhorn',
+  raceway: 'gellhorn-international-raceway',
 };
 
 function findLocation(input: string): Location | null {
@@ -154,10 +150,9 @@ const TOPICS: { keys: string[]; reply: string }[] = [
 ];
 
 const FALLBACKS = [
-  "That's outside what I know, and I don't guess for free. Ask me about a spot on the map — Starfish Island, Viceport, Little Havana, any of 'em.",
-  "Hmm. Never heard that one. Try me on a location — twelve of 'em on that map, and I've got stories for all twelve.",
-  "Can't help you there, friend. But name me a district and I'll tell you who really runs it.",
-  "You're asking the wrong question. Ask me about the places instead — that's where the answers live.",
+  "That's outside what I know, and I don't guess for free. Ask me about a district, the missions, cheats, cars or collectibles.",
+  "Hmm. Never heard that one. Name me a neighbourhood — Little Cuba, Key Lento, Port Gellhorn — and I'll tell you what's there.",
+  "Can't help you there, friend. Try the map — ten thousand places, one of them's what you're after.",
 ];
 
 const pick = <T,>(arr: T[]) => arr[Math.floor(Math.random() * arr.length)];

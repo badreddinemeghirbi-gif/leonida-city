@@ -1,0 +1,1670 @@
+{
+ "updated": "2026-12-06",
+ "weapons": [
+  {
+   "slug": "scorpio-nipper-38",
+   "name": "Scorpio Nipper .38",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "girardi-es9",
+   "name": "Girardi ES9",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "klose-k17",
+   "name": "Klose K17",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "duke-1922",
+   "name": "Duke 1922",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "girardi-es18",
+   "name": "Girardi ES18",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "klose-k17-mcd",
+   "name": "Klose K17 MCD",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "schlamm-drx",
+   "name": "Schlamm DRX",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "fairview-kalinga-50",
+   "name": "Fairview Kalinga .50",
+   "class": "Pistols",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "assassin-nipper-38",
+   "name": "Assassin Nipper .38",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "scorpio-nipper-38",
+   "confidence": "reported",
+   "sources": 6
+  },
+  {
+   "slug": "turnt-nipper-38",
+   "name": "Turnt Nipper .38",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "scorpio-nipper-38",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "zodiac-nipper-38",
+   "name": "Zodiac Nipper .38",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "black-eagle-import-kalinga",
+   "name": "Black Eagle Import Kalinga",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "fairview-kalinga-50",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "convict-kalinga-50",
+   "name": "Convict Kalinga .50",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "duval-signature-es9",
+   "name": "Duval Signature ES9",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "girardi-es9",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "caminos-signature-k17",
+   "name": "Caminos Signature K17",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "deadringer-1922",
+   "name": "Deadringer 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "marthas-1922",
+   "name": "Martha's 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "money-bag-1922",
+   "name": "Money Bag 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "the-silver-1922",
+   "name": "The Silver 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "nite-raptor-k17",
+   "name": "Nite Raptor K17",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "ptt-youngins-k17",
+   "name": "PTT Youngin$ K17",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "san4san-k17",
+   "name": "San4San K17",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "stoner-k17-mcd",
+   "name": "Stoner K17 MCD",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17-mcd",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "rogue-alpha-drx",
+   "name": "Rogue Alpha DRX",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "schlamm-drx",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "the-patriarch-drx",
+   "name": "The Patriarch DRX",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "schlamm-drx",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "sand-storm-es9",
+   "name": "Sand Storm ES9",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "girardi-es9",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "quarter-mile-es9",
+   "name": "Quarter Mile ES9",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "guardian-es18",
+   "name": "Guardian ES18",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "girardi-es18",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "brainwasher-1922",
+   "name": "Brainwasher 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "brians-1922",
+   "name": "Brian's 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "montys-1922",
+   "name": "Monty's 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "rauls-1922",
+   "name": "Raul's 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "russos-1922",
+   "name": "Russo's 1922",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "duke-1922",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "dumpster-k17-mcd",
+   "name": "Dumpster K17 MCD",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17-mcd",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "dwnplys-k17",
+   "name": "DWNPLY's K17",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "ejs-k17",
+   "name": "EJ's K17",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "klose-k17",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "gils-kalinga-50",
+   "name": "Gil's Kalinga .50",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "fairview-kalinga-50",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "low-point-nipper-38",
+   "name": "Low Point Nipper .38",
+   "class": "Pistols",
+   "unique": true,
+   "variantOf": "scorpio-nipper-38",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "wortham-wcr1",
+   "name": "Wortham WCR1",
+   "class": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "hawk-and-little-38",
+   "name": "Hawk & Little .38",
+   "class": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "duke-mustang-357",
+   "name": "Duke Mustang .357",
+   "class": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "scorpio-akulus",
+   "name": "Scorpio Akulus",
+   "class": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "hawk-and-little-morgan",
+   "name": "Hawk & Little Morgan",
+   "class": "Revolvers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "confirmed",
+   "sources": 5
+  },
+  {
+   "slug": "cargo-handl-38",
+   "name": "Cargo H&L .38",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "donnies-handl-38",
+   "name": "Donnie's H&L .38",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "lyles-handl-38",
+   "name": "Lyle's H&L .38",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "jack-sheepe-handl-38",
+   "name": "Jack Sheepe H&L .38",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "hawk-and-little-38",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "ride-free-handl-38",
+   "name": "Ride Free H&L .38",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "couch-potato-mustang-357",
+   "name": "Couch Potato Mustang .357",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "duke-mustang-357",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "honky-tonk-mustang-357",
+   "name": "Honky Tonk Mustang .357",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "duke-mustang-357",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "iron-and-oak-wcr-1",
+   "name": "Iron & Oak WCR-1",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "wortham-wcr1",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "swamp-bait-akulus",
+   "name": "Swamp Bait Akulus",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "scorpio-akulus",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "kingfishers-akulus",
+   "name": "Kingfishers Akulus",
+   "class": "Revolvers",
+   "unique": true,
+   "variantOf": "scorpio-akulus",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "wortham-w-10",
+   "name": "Wortham W-10",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "zhang-wu-type-9",
+   "name": "Zhang Wu Type 9",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "deever-tech-dsg",
+   "name": "Deever Tech DSG",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "bzi-vatra",
+   "name": "BZI Vatra",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "schlamm-dw-9",
+   "name": "Schlamm DW-9",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "vom-feuer-vf5",
+   "name": "Vom Feuer VF5",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "vom-feuer-vf5c",
+   "name": "Vom Feuer VF5C",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "adb-pd-90",
+   "name": "ADB PD-90",
+   "class": "SMGs",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "chromium-w-10",
+   "name": "Chromium W-10",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "little-friend-w-10",
+   "name": "Little Friend W-10",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "moneymaker-w-10",
+   "name": "Moneymaker W-10",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "conspiracist-type-9",
+   "name": "Conspiracist Type 9",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "zhang-wu-type-9",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "marabunta-grande-type-9",
+   "name": "Marabunta Grande Type 9",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "zhang-wu-type-9",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "neon-sunset-type-9",
+   "name": "Neon Sunset Type 9",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "zhang-wu-type-9",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "eris-fresh-dsg",
+   "name": "Eris Fresh DSG",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "deever-tech-dsg",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "chronic-vatra",
+   "name": "Chronic Vatra",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "bzi-vatra",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "double-cross-vatra",
+   "name": "Double Cross Vatra",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "bzi-vatra",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "spangled-vatra",
+   "name": "Spangled Vatra",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "bzi-vatra",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "kolt-and-associates-vatra",
+   "name": "Kolt & Associates Vatra",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "dazzler-dw-9",
+   "name": "Dazzler DW-9",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "schlamm-dw-9",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "crabshack-vf5",
+   "name": "Crabshack VF5",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "guardia-brothers-vf5",
+   "name": "Guardia Brothers VF5",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "scrapper-vf5c",
+   "name": "Scrapper VF5C",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5c",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "bae-luxes-w-10",
+   "name": "Bae-Luxe's W-10",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "roxys-w-10",
+   "name": "Roxy's W-10",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "tyrones-w-10",
+   "name": "Tyrone's W-10",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "wortham-w-10",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "midlife-crisis-vf5",
+   "name": "Midlife Crisis VF5",
+   "class": "SMGs",
+   "unique": true,
+   "variantOf": "vom-feuer-vf5",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "fortune-and-son-moreland-850",
+   "name": "Fortune & Son Moreland 850",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "fortune-and-son-gorse-425",
+   "name": "Fortune & Son Gorse 425",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "shrewsbury-drifter",
+   "name": "Shrewsbury Drifter",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "shrewsbury-hobo",
+   "name": "Shrewsbury Hobo",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "mason-and-keen-longshot",
+   "name": "Mason & Keen Longshot",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "mason-and-keen-shortstraw",
+   "name": "Mason & Keen Shortstraw",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "girardi-az1200",
+   "name": "Girardi AZ1200",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "girardi-verro",
+   "name": "Girardi Verro",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "girardi-super400",
+   "name": "Girardi Super400",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "kozlov-kvga-12",
+   "name": "Kozlov KVGA-12",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "goodwin-comshot-12",
+   "name": "Goodwin Comshot 12",
+   "class": "Shotguns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "backdoor-hobo",
+   "name": "Backdoor Hobo",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "shrewsbury-hobo",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "basher-gorse-425",
+   "name": "Basher Gorse 425",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-gorse-425",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "bruiser-super400",
+   "name": "Bruiser Super400",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-super400",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "darknite-drifter",
+   "name": "Darknite Drifter",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "shrewsbury-drifter",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "dirty-drifter",
+   "name": "Dirty Drifter",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "shrewsbury-drifter",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "final-chapter-kvga-12",
+   "name": "Final Chapter KVGA-12",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "kozlov-kvga-12",
+   "confidence": "reported",
+   "sources": 6
+  },
+  {
+   "slug": "final-chapter-shortstraw",
+   "name": "Final Chapter Shortstraw",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "mason-and-keen-shortstraw",
+   "confidence": "reported",
+   "sources": 6
+  },
+  {
+   "slug": "gutterball-moreland-850",
+   "name": "Gutterball Moreland 850",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-moreland-850",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "hellspawn-comshot-12",
+   "name": "Hellspawn Comshot 12",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "goodwin-comshot-12",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "hostile-super400",
+   "name": "Hostile Super400",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-super400",
+   "confidence": "reported",
+   "sources": 6
+  },
+  {
+   "slug": "nitepower-az1200",
+   "name": "Nitepower AZ1200",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-az1200",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "san4san-gorse-425",
+   "name": "San4San Gorse 425",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-gorse-425",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "smuggler-gorse-425",
+   "name": "Smuggler Gorse 425",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-gorse-425",
+   "confidence": "reported",
+   "sources": 7
+  },
+  {
+   "slug": "throttler-verro",
+   "name": "Throttler Verro",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "girardi-verro",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "unpacked-comshot-12",
+   "name": "Unpacked Comshot 12",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "goodwin-comshot-12",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "watcher-pro-moreland-850",
+   "name": "Watcher Pro Moreland 850",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-moreland-850",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "woodhatch-longshot",
+   "name": "Woodhatch Longshot",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "mason-and-keen-longshot",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "cpd-moreland-850",
+   "name": "CPD Moreland 850",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": "fortune-and-son-moreland-850",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "marabunta-grande-hobo",
+   "name": "Marabunta Grande Hobo",
+   "class": "Shotguns",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "duke-556",
+   "name": "Duke 556",
+   "class": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "hillinger-heathen",
+   "name": "Hillinger Heathen",
+   "class": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "vom-feuer-vf-g1",
+   "name": "Vom Feuer VF-G1",
+   "class": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "kozlov-kz-59",
+   "name": "Kozlov KZ-59",
+   "class": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "kozlov-hind",
+   "name": "Kozlov Hind",
+   "class": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "adb-fra",
+   "name": "ADB FRA",
+   "class": "Assault rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "clunker-556",
+   "name": "Clunker 556",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "cockroach-xtreme-556",
+   "name": "Cockroach Xtreme 556",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "cold-war-556",
+   "name": "Cold War 556",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "drug-mule-kz-59",
+   "name": "Drug Mule KZ-59",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "grx-556",
+   "name": "GRX 556",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "kingpin-heathen",
+   "name": "Kingpin Heathen",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "hillinger-heathen",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "kolt-and-associates-556",
+   "name": "Kolt & Associates 556",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "la-polilla-negra-kz-59",
+   "name": "La Polilla Negra KZ-59",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "la-polilla-negra-vf-g1",
+   "name": "La Polilla Negra VF-G1",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "vom-feuer-vf-g1",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "little-cuba-hind",
+   "name": "Little Cuba Hind",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-hind",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "marabunta-grande-kz-59",
+   "name": "Marabunta Grande KZ-59",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "nightmare-kz-59",
+   "name": "Nightmare KZ-59",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "petes-kz-59",
+   "name": "Pete's KZ-59",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "san4san-kz-59",
+   "name": "San4San KZ-59",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "kozlov-kz-59",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "star-spangled-556",
+   "name": "Star Spangled 556",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "duke-556",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "guardia-brothers-fra",
+   "name": "Guardia Brothers FRA",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "vice-city-heathen",
+   "name": "Vice City Heathen",
+   "class": "Assault rifles",
+   "unique": true,
+   "variantOf": "hillinger-heathen",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "hawk-and-little-mediator",
+   "name": "Hawk & Little Mediator",
+   "class": "Tactical rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "wortham-w-14",
+   "name": "Wortham W-14",
+   "class": "Tactical rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "hillinger-m306",
+   "name": "Hillinger M306",
+   "class": "Tactical rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "hillinger-m306-tmr",
+   "name": "Hillinger M306 TMR",
+   "class": "Tactical rifles",
+   "unique": false,
+   "variantOf": "hillinger-m306",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "black-eagle-import-m306-tmr",
+   "name": "Black Eagle Import M306 TMR",
+   "class": "Tactical rifles",
+   "unique": true,
+   "variantOf": "hillinger-m306-tmr",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "mossy-mediator",
+   "name": "Mossy Mediator",
+   "class": "Tactical rifles",
+   "unique": true,
+   "variantOf": "hawk-and-little-mediator",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "copperheads-w-14",
+   "name": "Copperheads W-14",
+   "class": "Tactical rifles",
+   "unique": true,
+   "variantOf": "wortham-w-14",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "kingfishers-w-22",
+   "name": "Kingfishers W-22",
+   "class": "Tactical rifles",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 7
+  },
+  {
+   "slug": "redneck-w-22",
+   "name": "Redneck W-22",
+   "class": "Tactical rifles",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "fortune-and-son-laird-350",
+   "name": "Fortune & Son Laird 350",
+   "class": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "shrewsbury-sm-69",
+   "name": "Shrewsbury SM-69",
+   "class": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "shrewsbury-sms-01",
+   "name": "Shrewsbury SMS-01",
+   "class": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "fairview-ff-sr",
+   "name": "Fairview FF-SR",
+   "class": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "fairview-ff-50",
+   "name": "Fairview FF-50",
+   "class": "Sniper rifles",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "island-poacher-ff-50",
+   "name": "Island Poacher FF-50",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fairview-ff-50",
+   "confidence": "reported",
+   "sources": 6
+  },
+  {
+   "slug": "hunters-laird-350",
+   "name": "Hunter's Laird 350",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "cruel-huntsmans-sm-69",
+   "name": "Cruel Huntsman's SM-69",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "fincredible-laird-350",
+   "name": "Fincredible Laird 350",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "firebreak-sm-69",
+   "name": "Firebreak SM-69",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "kingfishers-laird-350",
+   "name": "Kingfishers Laird 350",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": 5
+  },
+  {
+   "slug": "killtelligence-sm-69",
+   "name": "Killtelligence SM-69",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "twins-laird-350",
+   "name": "Twin's Laird 350",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": 4
+  },
+  {
+   "slug": "mister-mangrove-laird-350",
+   "name": "Mister Mangrove Laird 350",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fortune-and-son-laird-350",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "gun-nut-sms-01",
+   "name": "Gun Nut SMS-01",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sms-01",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "fib-sm-69",
+   "name": "FIB SM-69",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sm-69",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "iaa-sms-01",
+   "name": "IAA SMS-01",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "shrewsbury-sms-01",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "internal-affairs-ff-sr",
+   "name": "Internal Affairs FF-SR",
+   "class": "Sniper rifles",
+   "unique": true,
+   "variantOf": "fairview-ff-sr",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "adb-m350",
+   "name": "ADB M350",
+   "class": "Machine guns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "goodwin-lmg-6",
+   "name": "Goodwin LMG 6",
+   "class": "Machine guns",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "mercenary-lmg-6",
+   "name": "Mercenary LMG 6",
+   "class": "Machine guns",
+   "unique": true,
+   "variantOf": "goodwin-lmg-6",
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "hillinger-boomer",
+   "name": "Hillinger Boomer",
+   "class": "Launchers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "deever-tech-glr40",
+   "name": "Deever Tech GLR40",
+   "class": "Launchers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "hauners-h-at",
+   "name": "Hauners H-AT",
+   "class": "Launchers",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "frag-grenade",
+   "name": "Frag Grenade",
+   "class": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "sticky-bomb",
+   "name": "Sticky Bomb",
+   "class": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "molotov",
+   "name": "Molotov",
+   "class": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "flash-grenade",
+   "name": "Flash Grenade",
+   "class": "Throwables",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "hunting-knife",
+   "name": "Hunting Knife",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "bushcraft-knife",
+   "name": "Bushcraft Knife",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "edc-knife",
+   "name": "EDC Knife",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "survival-knife",
+   "name": "Survival Knife",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "diving-knife",
+   "name": "Diving Knife",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "switchblade",
+   "name": "Switchblade",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "brass-knuckles",
+   "name": "Brass Knuckles",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "baseball-bat",
+   "name": "Baseball Bat",
+   "class": "Melee",
+   "unique": false,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 2
+  },
+  {
+   "slug": "buntosaurus-bat",
+   "name": "Buntosaurus Bat",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": "baseball-bat",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "soldiers-combat-knife",
+   "name": "Soldier's Combat Knife",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "explorers-knife",
+   "name": "Explorer's Knife",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": "diving-knife",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "shark-knife",
+   "name": "Shark Knife",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": "diving-knife",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "cursed-knife",
+   "name": "Cursed Knife",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": "edc-knife",
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "tallaloko-knife",
+   "name": "Tallaloko Knife",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": null,
+   "confidence": "reported",
+   "sources": 3
+  },
+  {
+   "slug": "donnies-knife",
+   "name": "Donnie's Knife",
+   "class": "Melee",
+   "unique": true,
+   "variantOf": "bushcraft-knife",
+   "confidence": "reported",
+   "sources": 2
+  }
+ ]
+}

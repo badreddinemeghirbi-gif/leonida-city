@@ -29,14 +29,18 @@ const SOCIALS = [
 
 const NAV = [
   ['/map', 'Map'],
-  ['/locations', 'Locations'],
+  ['/missions', 'Missions'],
+  ['/cheats', 'Cheats'],
+  ['/collectibles', '100% Checklist'],
+  ['/locations', 'Districts'],
+  ['/garage', 'Garage'],
+  ['/weapons', 'Weapons'],
   ['/news', 'News'],
   ['/forum', 'Forum'],
   ['/gallery', 'Gallery'],
-  ['/missions', 'Missions'],
-  ['/cheats', 'Cheats'],
   ['/about', 'About'],
   ['/contact', 'Contact'],
+  ['/credits', 'Data credits'],
   ['/privacy', 'Privacy'],
   ['/terms', 'Terms'],
 ];

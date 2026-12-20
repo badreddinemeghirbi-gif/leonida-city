@@ -19,13 +19,13 @@ export const metadata: Metadata = {
     template: '%s | LEONIDA.CITY',
   },
   description:
-    'Explore Vice City like never before. Interactive map, location lore, AI guide, countdown timer, and exclusive GTA 6 content.',
+    'The free GTA 6 companion: a live map of 10,000+ places in Leonida, all 91 missions with a spoiler-free tracker, confirmed cheat codes, collectibles, cars and weapons.',
   keywords: ['GTA 6', 'Vice City', 'Leonida', 'GTA VI', 'game guide', 'interactive map', 'game companion'],
   authors: [{ name: 'LEONIDA.CITY' }],
   alternates: { canonical: '/' },
   openGraph: {
     title: 'LEONIDA.CITY — Explore Vice City',
-    description: 'The ultimate GTA 6 companion. Interactive map, AI chatbot, exclusive lore.',
+    description: 'Live GTA 6 map, mission tracker, cheat codes and 100% checklist for Leonida.',
     url: 'https://leonida.city',
     siteName: 'LEONIDA.CITY',
     type: 'website',
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'LEONIDA.CITY — Your Vice City Companion',
-    description: 'Explore Vice City with our interactive map and AI guide.',
+    description: 'Live GTA 6 map, mission tracker, cheat codes and 100% checklist for Leonida.',
     images: ['/images/map-high.png'],
   },
   robots: { index: true, follow: true },

@@ -1,67 +1,61 @@
 import type { Metadata } from 'next';
-import rawCheats from '@/data/cheats.json';
+import raw from '@/data/cheats.json';
 import CheatsBrowser, { type Cheat } from '@/components/CheatsBrowser';
 import AdUnit from '@/components/AdUnit';
 
-const data = rawCheats as {
-  status: string;
-  lastUpdated: string;
-  categories: string[];
-  codes: Cheat[];
-};
-
-/* Drop the placeholder row so the page shows the waiting state until
-   you add real entries to data/cheats.json */
-const codes = data.codes.filter((c) => !c.id.startsWith('example-'));
+const data = raw as { lastUpdated: string; total: number; categories: string[]; codes: Cheat[] };
 
 export const metadata: Metadata = {
-  title: 'GTA 6 Cheat Codes',
+  title: `GTA 6 Cheat Codes — ${data.codes.length} Confirmed Codes for PS5 & Xbox`,
   description:
-    'Every confirmed GTA 6 cheat code for PlayStation, Xbox and PC — tested before listing. No made-up codes.',
+    'Every GTA 6 cheat code confirmed by at least two independent guides, with the D-pad input, what it does and how to unlock it. PS5 and Xbox Series X|S.',
   alternates: { canonical: '/cheats' },
 };
+
+const STEPS = [
+  'Finish the main story. Cheats do nothing before the final mission.',
+  'Complete that cheat’s own unlock task — each code has one.',
+  'Be in free roam, then press Up on the D-pad to bring up the phone.',
+  'Hold L1 + R1 (PS5) or LB + RB (Xbox) and keep holding.',
+  'Enter the D-pad sequence. A sound and message confirm it.',
+];
 
 export default function CheatsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 pt-8 sm:px-8">
       <header className="mb-8">
-        <h1 className="font-display neon-gradient text-3xl font-bold sm:text-5xl">
-          Cheat Codes
-        </h1>
+        <h1 className="font-display neon-gradient text-3xl font-bold sm:text-5xl">Cheat Codes</h1>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-[var(--muted)]">
-          Confirmed cheat codes for Grand Theft Auto VI, sorted by platform and
-          category. Every code is tested before it goes on this page.
+          GTA VI has {data.total} cheats. {data.codes.length} codes are known so far — each one listed
+          here was printed identically by at least two independent guides. The rest are still being
+          cracked; this page grows as they are.
         </p>
       </header>
 
-      <CheatsBrowser
-        status={data.status}
-        categories={data.categories}
-        codes={codes}
-        lastUpdated={data.lastUpdated}
-      />
+      <section className="glass mb-8 rounded-xl border border-[var(--cyan)]/30 p-5">
+        <h2 className="font-display text-sm uppercase tracking-[0.2em] text-[var(--cyan)]">How to enter a cheat</h2>
+        <ol className="mt-3 space-y-2 text-sm text-[var(--muted)]">
+          {STEPS.map((s, i) => (
+            <li key={s} className="flex gap-3">
+              <span className="font-display text-[var(--pink)]">{i + 1}</span>
+              <span>{s}</span>
+            </li>
+          ))}
+        </ol>
+        <p className="mt-4 rounded-md border border-amber-400/30 bg-amber-400/5 p-3 text-xs text-amber-200/80">
+          ⚠ Any cheat switches off saving and trophies/achievements for the rest of that session.
+          Save first. Reloading your save brings both back.
+        </p>
+      </section>
+
+      <CheatsBrowser categories={data.categories} codes={data.codes} />
 
       <AdUnit slot="0000000005" format="horizontal" minHeight={90} />
 
-      <section className="mt-12 space-y-4 text-sm leading-relaxed text-[var(--muted)]">
-        <h2 className="font-display text-lg text-white">How cheat codes work</h2>
-        <p>
-          In previous entries in the series, cheats are entered as button
-          sequences on console or typed into an in-game phone or console command
-          line on PC. They typically disable achievements or trophies for that
-          save, and most do not persist after a reload.
-        </p>
-        <p>
-          Using cheats in online modes has historically resulted in bans. Nothing
-          on this page is intended for use in multiplayer.
-        </p>
-        <p className="rounded-lg border border-white/10 bg-white/[0.02] p-4 text-xs text-white/45">
-          <strong className="text-white/65">A word on fake cheats:</strong> every
-          major game launch brings a wave of invented codes posted for clicks. We
-          don&apos;t publish a code until it has been tested, and we mark
-          anything unconfirmed clearly.
-        </p>
-      </section>
+      <p className="mt-10 text-xs leading-relaxed text-white/35">
+        PC players: GTA VI is on PS5 and Xbox Series X|S only for now. The D-pad codes are identical on
+        both consoles. Updated {data.lastUpdated}.
+      </p>
     </div>
   );
 }

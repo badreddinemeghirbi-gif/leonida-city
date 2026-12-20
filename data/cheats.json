@@ -1,31 +1,394 @@
 {
-  "status": "pending",
-  "lastUpdated": "",
-  "note": "Set status to 'live' once you have real codes. While it's 'pending' the page shows the waiting state and hides the table.",
-  "categories": [
-    "Weapons",
-    "Health & Armor",
-    "Vehicles",
-    "Wanted Level",
-    "World & Weather",
-    "Player Effects",
-    "Movement",
-    "Spawn"
-  ],
-  "codes": [
-    {
-      "id": "example-delete-me",
-      "name": "EXAMPLE — delete this entry",
-      "description": "Copy this block's shape for every real cheat you add. Leave a platform empty if the code doesn't exist there.",
-      "category": "Weapons",
-      "effect": "Gives the player a full weapon loadout",
-      "codes": {
-        "playstation": "R1, R2, L1, R2, LEFT, DOWN, RIGHT, UP",
-        "xbox": "RB, RT, LB, RT, LEFT, DOWN, RIGHT, UP",
-        "pc": "TOOLUP"
-      },
-      "verified": false,
-      "source": ""
-    }
-  ]
+ "status": "live",
+ "lastUpdated": "December 2026",
+ "total": 61,
+ "categories": [
+  "Player",
+  "Combat",
+  "Spawn Vehicle",
+  "World",
+  "Screen Filter"
+ ],
+ "codes": [
+  {
+   "id": "250000",
+   "name": "$250,000",
+   "category": "Player",
+   "effect": "Adds $250,000 to your cash",
+   "code": [
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "UP",
+    "LEFT",
+    "DOWN",
+    "RIGHT"
+   ],
+   "unlock": null,
+   "verified": true
+  },
+  {
+   "id": "drunk",
+   "name": "Drunk",
+   "category": "Player",
+   "effect": "Leaves you and your partner drunk",
+   "code": [
+    "UP",
+    "LEFT",
+    "RIGHT",
+    "UP",
+    "UP",
+    "LEFT",
+    "RIGHT",
+    "UP",
+    "LEFT",
+    "RIGHT"
+   ],
+   "unlock": "Spend $2,500 on alcohol",
+   "verified": true
+  },
+  {
+   "id": "raise-heat",
+   "name": "Raise Heat Level",
+   "category": "Player",
+   "effect": "Turns the heat up across the map",
+   "code": [
+    "LEFT",
+    "DOWN",
+    "RIGHT",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP"
+   ],
+   "unlock": "Lose a 3-star wanted level 25 times",
+   "verified": true
+  },
+  {
+   "id": "raise-wanted",
+   "name": "Raise Wanted Level",
+   "category": "Player",
+   "effect": "Raises your wanted level",
+   "code": [
+    "LEFT",
+    "DOWN",
+    "RIGHT",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "UP"
+   ],
+   "unlock": "Lose a 3-star wanted level 50 times",
+   "verified": true
+  },
+  {
+   "id": "unlimited-focus",
+   "name": "Unlimited Focus",
+   "category": "Player",
+   "effect": "Combat Focus never drains",
+   "code": [
+    "DOWN",
+    "UP",
+    "UP",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP",
+    "DOWN",
+    "UP",
+    "RIGHT"
+   ],
+   "unlock": "Finish the main story",
+   "verified": true
+  },
+  {
+   "id": "body-armor",
+   "name": "Body Armor",
+   "category": "Player",
+   "effect": "Gives you body armor",
+   "code": [
+    "DOWN",
+    "UP",
+    "LEFT",
+    "UP",
+    "UP",
+    "UP",
+    "UP",
+    "UP",
+    "DOWN",
+    "DOWN"
+   ],
+   "unlock": "Complete 100 workouts",
+   "verified": true
+  },
+  {
+   "id": "max-ammo",
+   "name": "Max Ammo",
+   "category": "Combat",
+   "effect": "Tops up every weapon you carry",
+   "code": [
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "LEFT",
+    "UP",
+    "UP",
+    "DOWN",
+    "LEFT"
+   ],
+   "unlock": "25 bronze medals or better at shooting ranges",
+   "verified": true
+  },
+  {
+   "id": "infinite-ammo",
+   "name": "Infinite Ammo",
+   "category": "Combat",
+   "effect": "Ammo never runs out",
+   "code": [
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "LEFT",
+    "UP",
+    "DOWN",
+    "DOWN",
+    "DOWN"
+   ],
+   "unlock": "25 silver medals or better at shooting ranges",
+   "verified": true
+  },
+  {
+   "id": "no-reload",
+   "name": "No Reload",
+   "category": "Combat",
+   "effect": "Unlimited ammo with no reloading",
+   "code": [
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "LEFT",
+    "UP",
+    "DOWN",
+    "DOWN",
+    "UP"
+   ],
+   "unlock": "25 gold medals at shooting ranges",
+   "verified": true
+  },
+  {
+   "id": "attack-force",
+   "name": "Attack Force",
+   "category": "Combat",
+   "effect": "Shots and melee hits send people flying",
+   "code": [
+    "DOWN",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "RIGHT",
+    "DOWN",
+    "DOWN",
+    "UP",
+    "DOWN"
+   ],
+   "unlock": null,
+   "verified": true
+  },
+  {
+   "id": "exploding-balls",
+   "name": "Exploding Balls",
+   "category": "Combat",
+   "effect": "Sports balls explode on impact",
+   "code": [
+    "DOWN",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "RIGHT",
+    "DOWN",
+    "DOWN",
+    "UP",
+    "RIGHT"
+   ],
+   "unlock": "Hit 20 enemies with explosive damage",
+   "verified": true
+  },
+  {
+   "id": "vehicle-force",
+   "name": "Vehicle Force",
+   "category": "Combat",
+   "effect": "Anyone your vehicle hits is launched",
+   "code": [
+    "DOWN",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "UP",
+    "DOWN"
+   ],
+   "unlock": "Kill 25 people with a vehicle",
+   "verified": true
+  },
+  {
+   "id": "boomazoom",
+   "name": "Maibatsu Boomazoom",
+   "category": "Spawn Vehicle",
+   "effect": "Spawns a Boomazoom mobility scooter",
+   "code": [
+    "LEFT",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "LEFT",
+    "UP",
+    "LEFT"
+   ],
+   "unlock": "Complete 5 shopping challenges",
+   "verified": true
+  },
+  {
+   "id": "mtl-pumper",
+   "name": "MTL Pumper",
+   "category": "Spawn Vehicle",
+   "effect": "Spawns an MTL Pumper fire truck",
+   "code": [
+    "LEFT",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "RIGHT",
+    "UP"
+   ],
+   "unlock": "Discover the MTL Pumper in the Progress menu",
+   "verified": true
+  },
+  {
+   "id": "hvy-bulldozer",
+   "name": "HVY Bulldozer",
+   "category": "Spawn Vehicle",
+   "effect": "Spawns an HVY Bulldozer",
+   "code": [
+    "LEFT",
+    "UP",
+    "RIGHT",
+    "DOWN",
+    "LEFT",
+    "RIGHT",
+    "RIGHT",
+    "DOWN"
+   ],
+   "unlock": "Discover the HVY Bulldozer in the Progress menu",
+   "verified": true
+  },
+  {
+   "id": "cycle-weather",
+   "name": "Cycle Weather",
+   "category": "World",
+   "effect": "Steps through the weather types",
+   "code": [
+    "DOWN",
+    "RIGHT",
+    "UP",
+    "DOWN",
+    "RIGHT",
+    "UP",
+    "RIGHT"
+   ],
+   "unlock": null,
+   "verified": true
+  },
+  {
+   "id": "cataclysm",
+   "name": "Cataclysm",
+   "category": "Screen Filter",
+   "effect": "Fills the air with murky smoke",
+   "code": [
+    "DOWN",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "RIGHT",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "RIGHT",
+    "RIGHT"
+   ],
+   "unlock": "Discover Martha's Vamos in the Progress menu",
+   "verified": true
+  },
+  {
+   "id": "dark-mirror",
+   "name": "Dark Mirror",
+   "category": "Screen Filter",
+   "effect": "Darkened screen filter",
+   "code": [
+    "DOWN",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "RIGHT",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "RIGHT",
+    "LEFT"
+   ],
+   "unlock": "Make $500,000 selling vehicles",
+   "verified": true
+  },
+  {
+   "id": "dollhouse",
+   "name": "Dollhouse",
+   "category": "Screen Filter",
+   "effect": "Saturated colours in a narrow frame",
+   "code": [
+    "DOWN",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "RIGHT",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "DOWN",
+    "RIGHT"
+   ],
+   "unlock": "Spend 8 hours with your partner",
+   "verified": true
+  },
+  {
+   "id": "faded-glory",
+   "name": "Faded Glory",
+   "category": "Screen Filter",
+   "effect": "Washed-out CRT television look",
+   "code": [
+    "DOWN",
+    "DOWN",
+    "UP",
+    "RIGHT",
+    "RIGHT",
+    "UP",
+    "LEFT",
+    "LEFT",
+    "LEFT",
+    "RIGHT"
+   ],
+   "unlock": "Rob 50 stores with your partner",
+   "verified": true
+  }
+ ]
 }

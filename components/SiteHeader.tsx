@@ -6,16 +6,15 @@ import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const NAV = [
-  { href: '/', label: 'Home' },
   { href: '/map', label: 'Map' },
-  { href: '/locations', label: 'Locations' },
+  { href: '/missions', label: 'Missions' },
+  { href: '/cheats', label: 'Cheats' },
+  { href: '/collectibles', label: '100%' },
+  { href: '/locations', label: 'Districts' },
+  { href: '/garage', label: 'Garage' },
   { href: '/news', label: 'News' },
   { href: '/forum', label: 'Forum' },
   { href: '/gallery', label: 'Gallery' },
-  { href: '/missions', label: 'Missions' },
-  { href: '/cheats', label: 'Cheats' },
-  { href: '/about', label: 'About' },
-  { href: '/contact', label: 'Contact' },
 ];
 
 export default function SiteHeader() {
@@ -35,7 +34,7 @@ export default function SiteHeader() {
   useEffect(() => setOpen(false), [pathname]);
 
   const isActive = (href: string) =>
-    href === '/' ? pathname === '/' : pathname.startsWith(href);
+    href === '/locations' ? pathname.startsWith('/location') : pathname.startsWith(href);
 
   return (
     <header
