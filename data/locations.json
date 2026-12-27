@@ -4,24 +4,10 @@
   "name": "Ocean Beach",
   "county": "Vice-Dale County",
   "parent": "Vice Beach",
-  "icon": "🏖️",
-  "lore": "796 mapped spots in Ocean Beach, Vice Beach — Bars and clubs (41), Random events (34), Ahol street art (28).",
-  "fullDescription": "Ocean Beach, Vice Beach sits in Vice-Dale County. Worth knowing on the map: Bars and clubs (41), Random events (34), Ahol street art (28), Safes (21), Cafes and takeout (21), Towable ATMs (17). 3 story missions start here, beginning with “Steal the Zorrusso for Randy” in Chapter 3.",
-  "heroImage": "/images/City/Ocean-Beach-Vice-City.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Ocean-Beach.png",
-  "heroVideo": "/videos/Ocean-Beach-Vice-City.mp4",
-  "footprint": "/districts/ocean-beach.svg",
-  "coordinates": {
-   "x": 89.0,
-   "y": 50.0
-  },
   "game": {
    "x": 1721,
    "y": 659
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": true,
   "total": 796,
   "stats": {
    "Collectibles": 59,
@@ -114,24 +100,10 @@
   "name": "Downtown",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "🏙️",
-  "lore": "365 mapped spots in Downtown, Vice City — Towable ATMs (16), Ahol street art (14), Knife flights (14).",
-  "fullDescription": "Downtown, Vice City sits in Vice-Dale County. Worth knowing on the map: Towable ATMs (16), Ahol street art (14), Knife flights (14), Bars and clubs (14), Random events (12), Souvenir & Swimwear stores (9). 2 story missions start here, beginning with “Lawyer Up” in Chapter 4.",
-  "heroImage": "/images/City/Downtown-Vice-City.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Downtown-Vice-City.png",
-  "heroVideo": "/videos/Downtown-Vice-City.mp4",
-  "footprint": "/districts/downtown.svg",
-  "coordinates": {
-   "x": 70.5,
-   "y": 54.2
-  },
   "game": {
    "x": -682,
    "y": -87
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": true,
   "total": 365,
   "stats": {
    "Collectibles": 33,
@@ -202,24 +174,10 @@
   "name": "Little Cuba",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "🎺",
-  "lore": "217 mapped spots in Little Cuba, Vice City — Safes (9), Ahol street art (5), Random events (5).",
-  "fullDescription": "Little Cuba, Vice City sits in Vice-Dale County. Worth knowing on the map: Safes (9), Ahol street art (5), Random events (5), Basketball hoops (4), Bars and clubs (4), Magazines, books and comics (3).",
-  "heroImage": "/images/City/Little-Havana-Vice-City.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Little-Havana.png",
-  "heroVideo": "",
-  "footprint": "/districts/little-cuba.svg",
-  "coordinates": {
-   "x": 66.5,
-   "y": 53.0
-  },
   "game": {
    "x": -1195,
    "y": 129
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": true,
   "total": 217,
   "stats": {
    "Collectibles": 12,
@@ -297,24 +255,10 @@
   "name": "Washington Beach",
   "county": "Vice-Dale County",
   "parent": "Vice Beach",
-  "icon": "🏖️",
-  "lore": "166 mapped spots in Washington Beach, Vice Beach — Bars and clubs (15), WAiNK scans (7), Street food and kiosks (7).",
-  "fullDescription": "Washington Beach, Vice Beach sits in Vice-Dale County. Worth knowing on the map: Bars and clubs (15), WAiNK scans (7), Street food and kiosks (7), Knife flights (6), Random events (6), Ahol street art (2). 6 story missions start here, beginning with “Company Cars” in Chapter 4. Safehouse: Y Vice City.",
-  "heroImage": "/images/City/Washington-Beach-Vice-City.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Washington-Beach.png",
-  "heroVideo": "",
-  "footprint": "/districts/washington-beach.svg",
-  "coordinates": {
-   "x": 89.4,
-   "y": 42.3
-  },
   "game": {
    "x": 1777,
    "y": 1994
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": true,
   "total": 166,
   "stats": {
    "Collectibles": 16,
@@ -394,24 +338,10 @@
   "name": "Vice City International Airport",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "✈️",
-  "lore": "97 mapped spots in Vice City International Airport — Stunt jumps (7), SCOOP containers (4), Under the bridges (4).",
-  "fullDescription": "Vice City International Airport sits in Vice-Dale County. Worth knowing on the map: Stunt jumps (7), SCOOP containers (4), Under the bridges (4), Cocaine flamingos (1), WAiNK scans (1), Right Wing America's Hero (1). 5 story missions start here, beginning with “Party Hard” in Chapter 4.",
-  "heroImage": "/images/City/Escobar-International-Airport.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Escobar-International-Airport.png",
-  "heroVideo": "/videos/Escobar-International-Airport.mp4",
-  "footprint": "/districts/vice-city-international-airport.svg",
-  "coordinates": {
-   "x": 57.2,
-   "y": 57.6
-  },
   "game": {
    "x": -2405,
    "y": -678
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": true,
   "total": 97,
   "stats": {
    "Collectibles": 6,
@@ -482,24 +412,10 @@
   "name": "Port Vice City",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "⚓",
-  "lore": "61 mapped spots in Port Vice City — SCOOP containers (7), Basketball hoops (3), Safes (3).",
-  "fullDescription": "Port Vice City sits in Vice-Dale County. Worth knowing on the map: SCOOP containers (7), Basketball hoops (3), Safes (3), Towable ATMs (3), Magazines, books and comics (1), Liberty City Swingers (1).",
-  "heroImage": "/images/City/Viceport-Harbor.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Viceport-Harbor.png",
-  "heroVideo": "",
-  "footprint": "/districts/port-vice-city.svg",
-  "coordinates": {
-   "x": 80.8,
-   "y": 56.7
-  },
   "game": {
    "x": 660,
    "y": -516
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": true,
   "total": 61,
   "stats": {
    "Collectibles": 8,
@@ -561,24 +477,10 @@
   "name": "Leaf Links",
   "county": "Vice-Dale County",
   "parent": "Vice Beach",
-  "icon": "⛳",
-  "lore": "34 mapped spots in Leaf Links, Vice Beach — Basketball hoops (3), Safes (2), Magazines, books and comics (1).",
-  "fullDescription": "Leaf Links, Vice Beach sits in Vice-Dale County. Worth knowing on the map: Basketball hoops (3), Safes (2), Magazines, books and comics (1), Vice City Club de Futbol (1), Liberty City Penetrators (1), Under the bridges (1).",
-  "heroImage": "/images/City/Leaf-Links-Golf-Course.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Leaf-Links-Golf-Course.png",
-  "heroVideo": "",
-  "footprint": "/districts/leaf-links.svg",
-  "coordinates": {
-   "x": 80.1,
-   "y": 39.5
-  },
   "game": {
    "x": 570,
    "y": 2497
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": true,
   "total": 34,
   "stats": {
    "Collectibles": 1,
@@ -647,24 +549,10 @@
   "name": "Starfish Island",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "26 mapped spots in Starfish Island — Basketball hoops (3), Standout vehicles (3), Safes (2).",
-  "fullDescription": "Starfish Island sits in Vice-Dale County. Worth knowing on the map: Basketball hoops (3), Standout vehicles (3), Safes (2), SCOOP containers (1), Random events (1).",
-  "heroImage": "/images/City/Starfish-Island-Vice-City.png",
-  "cardThumbnail": "/images/CARD-THUMBNAILS/Starfish-Island.png",
-  "heroVideo": "/videos/Starfish-Island.mp4",
-  "footprint": "/districts/starfish-island.svg",
-  "coordinates": {
-   "x": 81.7,
-   "y": 51.0
-  },
   "game": {
    "x": 772,
    "y": 482
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": true,
   "total": 26,
   "stats": {
    "Collectibles": 1,
@@ -709,24 +597,10 @@
   "name": "Port Gellhorn",
   "county": "Kelly County",
   "parent": "",
-  "icon": "⚓",
-  "lore": "579 mapped spots in Port Gellhorn — SCOOP containers (27), Random events (24), Safes (19).",
-  "fullDescription": "Port Gellhorn sits in Kelly County. Worth knowing on the map: SCOOP containers (27), Random events (24), Safes (19), Cocaine flamingos (9), Under the bridges (9), Stunt jumps (8). 4 story missions start here, beginning with “Moses” in Chapter 2.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/port-gellhorn.svg",
-  "heroVideo": "",
-  "footprint": "/districts/port-gellhorn.svg",
-  "coordinates": {
-   "x": 25.2,
-   "y": 32.1
-  },
   "game": {
    "x": -6558,
    "y": 3783
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 579,
   "stats": {
    "Collectibles": 53,
@@ -836,24 +710,10 @@
   "name": "Key Lento",
   "county": "Mariana County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "393 mapped spots in Key Lento — Random events (28), Safes (14), Magazines, books and comics (12).",
-  "fullDescription": "Key Lento sits in Mariana County. Worth knowing on the map: Random events (28), Safes (14), Magazines, books and comics (12), Basketball hoops (9), Bars and clubs (7), Cocaine flamingos (6). 14 story missions start here, beginning with “Gear Up” in Chapter 1. Safehouse: Jason's House.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/key-lento.svg",
-  "heroVideo": "",
-  "footprint": "/districts/key-lento.svg",
-  "coordinates": {
-   "x": 56.6,
-   "y": 87.4
-  },
   "game": {
    "x": -2491,
    "y": -5895
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 393,
   "stats": {
    "Collectibles": 38,
@@ -960,24 +820,10 @@
   "name": "Capri",
   "county": "Mariana County",
   "parent": "",
-  "icon": "📍",
-  "lore": "388 mapped spots in Capri — Safes (23), Random events (7), Cocaine flamingos (6).",
-  "fullDescription": "Capri sits in Mariana County. Worth knowing on the map: Safes (23), Random events (7), Cocaine flamingos (6), Towable ATMs (6), Cafes and takeout (6), Street food and kiosks (6).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/capri.svg",
-  "heroVideo": "",
-  "footprint": "/districts/capri.svg",
-  "coordinates": {
-   "x": 23.0,
-   "y": 52.7
-  },
   "game": {
    "x": -6849,
    "y": 173
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 388,
   "stats": {
    "Collectibles": 22,
@@ -1059,24 +905,10 @@
   "name": "Lummox County",
   "county": "Lummox County",
   "parent": "Countryside",
-  "icon": "🌾",
-  "lore": "381 mapped spots in Lummox County — Meteorites (69), Random events (37), Stunt jumps (16).",
-  "fullDescription": "The open countryside of Lummox County, outside the named towns. Worth knowing on the map: Meteorites (69), Random events (37), Stunt jumps (16), Under the bridges (16), Cocaine flamingos (14), WAiNK scans (14).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/lummox-county.svg",
-  "heroVideo": "",
-  "footprint": "/districts/lummox-county.svg",
-  "coordinates": {
-   "x": 49.8,
-   "y": 12.8
-  },
   "game": {
    "x": -3372,
    "y": 7168
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 381,
   "stats": {
    "Collectibles": 129,
@@ -1160,24 +992,10 @@
   "name": "Kelly County",
   "county": "Kelly County",
   "parent": "Countryside",
-  "icon": "🌾",
-  "lore": "361 mapped spots in Kelly County — Random events (59), SCOOP containers (26), Under the bridges (17).",
-  "fullDescription": "The open countryside of Kelly County, outside the named towns. Worth knowing on the map: Random events (59), SCOOP containers (26), Under the bridges (17), Stunt jumps (15), Meteorites (14), Street food and kiosks (11). 7 story missions start here, beginning with “What's in the Bag?” in Chapter 2.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/kelly-county.svg",
-  "heroVideo": "",
-  "footprint": "/districts/kelly-county.svg",
-  "coordinates": {
-   "x": 35.9,
-   "y": 34.1
-  },
   "game": {
    "x": -5169,
    "y": 3438
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 361,
   "stats": {
    "Collectibles": 64,
@@ -1271,24 +1089,10 @@
   "name": "Mariana County",
   "county": "Mariana County",
   "parent": "Countryside",
-  "icon": "🌾",
-  "lore": "353 mapped spots in Mariana County — SCOOP containers (24), Meteorites (22), Doubloons (20).",
-  "fullDescription": "The open countryside of Mariana County, outside the named towns. Worth knowing on the map: SCOOP containers (24), Meteorites (22), Doubloons (20), Under the bridges (19), Random events (19), Stunt jumps (12). 2 story missions start here, beginning with “South Leonida Real Estate” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/mariana-county.svg",
-  "heroVideo": "",
-  "footprint": "/districts/mariana-county.svg",
-  "coordinates": {
-   "x": 42.2,
-   "y": 76.1
-  },
   "game": {
    "x": -4357,
    "y": -3922
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 353,
   "stats": {
    "Collectibles": 97,
@@ -1379,24 +1183,10 @@
   "name": "Hamlet",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "📍",
-  "lore": "335 mapped spots in Hamlet — Random events (27), SCOOP containers (15), Safes (13).",
-  "fullDescription": "Hamlet sits in Vice-Dale County. Worth knowing on the map: Random events (27), SCOOP containers (15), Safes (13), Convenience stores (7), Under the bridges (5), Street food and kiosks (5). 4 story missions start here, beginning with “Prologue” in Chapter 1.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/hamlet.svg",
-  "heroVideo": "",
-  "footprint": "/districts/hamlet.svg",
-  "coordinates": {
-   "x": 55.2,
-   "y": 72.4
-  },
   "game": {
    "x": -2664,
    "y": -3276
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 335,
   "stats": {
    "Collectibles": 23,
@@ -1476,24 +1266,10 @@
   "name": "La Perle",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "320 mapped spots in La Perle, Vice City — Random events (24), Ahol street art (12), Safes (12).",
-  "fullDescription": "La Perle, Vice City sits in Vice-Dale County. Worth knowing on the map: Random events (24), Ahol street art (12), Safes (12), SCOOP containers (5), Magazines, books and comics (4), Ed Comics Universe (4). 3 story missions start here, beginning with “Tyrone” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/la-perle.svg",
-  "heroVideo": "",
-  "footprint": "/districts/la-perle.svg",
-  "coordinates": {
-   "x": 68.6,
-   "y": 45.3
-  },
   "game": {
    "x": -926,
    "y": 1471
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 320,
   "stats": {
    "Collectibles": 28,
@@ -1583,24 +1359,10 @@
   "name": "Ambrosia",
   "county": "Kelly County",
   "parent": "",
-  "icon": "📍",
-  "lore": "278 mapped spots in Ambrosia — Safes (24), Random events (10), SCOOP containers (7).",
-  "fullDescription": "Ambrosia sits in Kelly County. Worth knowing on the map: Safes (24), Random events (10), SCOOP containers (7), Cocaine flamingos (6), Basketball hoops (6), Stunt jumps (5).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/ambrosia.svg",
-  "heroVideo": "",
-  "footprint": "/districts/ambrosia.svg",
-  "coordinates": {
-   "x": 53.8,
-   "y": 30.0
-  },
   "game": {
    "x": -2848,
    "y": 4160
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 278,
   "stats": {
    "Collectibles": 17,
@@ -1683,24 +1445,10 @@
   "name": "Salton",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "266 mapped spots in Salton, Vice City — SCOOP containers (10), Ahol street art (8), Basketball hoops (7).",
-  "fullDescription": "Salton, Vice City sits in Vice-Dale County. Worth knowing on the map: SCOOP containers (10), Ahol street art (8), Basketball hoops (7), Random events (6), Safes (6), Towable ATMs (4). 2 story missions start here, beginning with “Car Service” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/salton.svg",
-  "heroVideo": "",
-  "footprint": "/districts/salton.svg",
-  "coordinates": {
-   "x": 64.3,
-   "y": 56.6
-  },
   "game": {
    "x": -1485,
    "y": -496
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 266,
   "stats": {
    "Collectibles": 21,
@@ -1785,24 +1533,10 @@
   "name": "Tequesta",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "🏙️",
-  "lore": "246 mapped spots in Tequesta, Vice City — Random events (10), Towable ATMs (10), Bars and clubs (10).",
-  "fullDescription": "Tequesta, Vice City sits in Vice-Dale County. Worth knowing on the map: Random events (10), Towable ATMs (10), Bars and clubs (10), Knife flights (8), Safes (8), BASE jumps (7). 2 story missions start here, beginning with “Sinfrontera National Bank” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/tequesta.svg",
-  "heroVideo": "",
-  "footprint": "/districts/tequesta.svg",
-  "coordinates": {
-   "x": 68.9,
-   "y": 59.9
-  },
   "game": {
    "x": -893,
    "y": -1077
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 246,
   "stats": {
    "Collectibles": 10,
@@ -1879,24 +1613,10 @@
   "name": "Watson Bay",
   "county": "Mariana County",
   "parent": "",
-  "icon": "⚓",
-  "lore": "244 mapped spots in Watson Bay — Random events (9), SCOOP containers (8), Safes (8).",
-  "fullDescription": "Watson Bay sits in Mariana County. Worth knowing on the map: Random events (9), SCOOP containers (8), Safes (8), Cocaine flamingos (5), Towable ATMs (5), Under the bridges (4).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/watson-bay.svg",
-  "heroVideo": "",
-  "footprint": "/districts/watson-bay.svg",
-  "coordinates": {
-   "x": 37.5,
-   "y": 72.2
-  },
   "game": {
    "x": -4964,
    "y": -3228
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 244,
   "stats": {
    "Collectibles": 21,
@@ -1972,24 +1692,10 @@
   "name": "Waning Sands",
   "county": "Leonard County",
   "parent": "",
-  "icon": "🏖️",
-  "lore": "234 mapped spots in Waning Sands — Safes (10), Under the bridges (8), Random events (6).",
-  "fullDescription": "Waning Sands sits in Leonard County. Worth knowing on the map: Safes (10), Under the bridges (8), Random events (6), Basketball hoops (6), Towable ATMs (6), Street food and kiosks (5).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/waning-sands.svg",
-  "heroVideo": "",
-  "footprint": "/districts/waning-sands.svg",
-  "coordinates": {
-   "x": 75.5,
-   "y": 31.8
-  },
   "game": {
    "x": -32,
    "y": 3845
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 234,
   "stats": {
    "Collectibles": 12,
@@ -2062,24 +1768,10 @@
   "name": "Rockridge",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "218 mapped spots in Rockridge, Vice City — Random events (16), Safes (12), SCOOP containers (5).",
-  "fullDescription": "Rockridge, Vice City sits in Vice-Dale County. Worth knowing on the map: Random events (16), Safes (12), SCOOP containers (5), Ahol street art (5), Basketball hoops (3), Towable ATMs (3).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/rockridge.svg",
-  "heroVideo": "",
-  "footprint": "/districts/rockridge.svg",
-  "coordinates": {
-   "x": 66.0,
-   "y": 48.7
-  },
   "game": {
    "x": -1262,
    "y": 873
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 218,
   "stats": {
    "Collectibles": 14,
@@ -2151,24 +1843,10 @@
   "name": "Crosstown",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "217 mapped spots in Crosstown, Vice City — Random events (15), Safes (11), Ahol street art (8).",
-  "fullDescription": "Crosstown, Vice City sits in Vice-Dale County. Worth knowing on the map: Random events (15), Safes (11), Ahol street art (8), Towable ATMs (6), SCOOP containers (5), Convenience stores (5). 9 story missions start here, beginning with “Dealer's Choice” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/crosstown.svg",
-  "heroVideo": "",
-  "footprint": "/districts/crosstown.svg",
-  "coordinates": {
-   "x": 70.8,
-   "y": 47.3
-  },
   "game": {
    "x": -647,
    "y": 1130
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 217,
   "stats": {
    "Collectibles": 21,
@@ -2249,24 +1927,10 @@
   "name": "Balsero",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "205 mapped spots in Balsero, Vice City — SCOOP containers (18), Random events (13), Safes (10).",
-  "fullDescription": "Balsero, Vice City sits in Vice-Dale County. Worth knowing on the map: SCOOP containers (18), Random events (13), Safes (10), Under the bridges (4), Style magazines (3), Cocaine flamingos (2).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/balsero.svg",
-  "heroVideo": "",
-  "footprint": "/districts/balsero.svg",
-  "coordinates": {
-   "x": 58.7,
-   "y": 50.5
-  },
   "game": {
    "x": -2212,
    "y": 575
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 205,
   "stats": {
    "Collectibles": 28,
@@ -2345,24 +2009,10 @@
   "name": "Belville",
   "county": "Leonard County",
   "parent": "",
-  "icon": "📍",
-  "lore": "176 mapped spots in Belville — Random events (6), Basketball hoops (6), Magazines, books and comics (5).",
-  "fullDescription": "Belville sits in Leonard County. Worth knowing on the map: Random events (6), Basketball hoops (6), Magazines, books and comics (5), Safes (5), Gas stations (4), Towable ATMs (3).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/belville.svg",
-  "heroVideo": "",
-  "footprint": "/districts/belville.svg",
-  "coordinates": {
-   "x": 65.4,
-   "y": 37.5
-  },
   "game": {
    "x": -1346,
    "y": 2843
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 176,
   "stats": {
    "Collectibles": 10,
@@ -2436,24 +2086,10 @@
   "name": "Peacock Bay",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "⚓",
-  "lore": "154 mapped spots in Peacock Bay, Vice City — Ahol street art (6), Knife flights (6), Bars and clubs (6).",
-  "fullDescription": "Peacock Bay, Vice City sits in Vice-Dale County. Worth knowing on the map: Ahol street art (6), Knife flights (6), Bars and clubs (6), Random events (4), Safes (4), Cafes and takeout (3). 1 story mission start here, beginning with “Mami Knows Best” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/peacock-bay.svg",
-  "heroVideo": "",
-  "footprint": "/districts/peacock-bay.svg",
-  "coordinates": {
-   "x": 66.4,
-   "y": 64.5
-  },
   "game": {
    "x": -1214,
    "y": -1884
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 154,
   "stats": {
    "Collectibles": 13,
@@ -2522,24 +2158,10 @@
   "name": "Southside",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "149 mapped spots in Southside, Vice City — Random events (8), SCOOP containers (6), Safes (6).",
-  "fullDescription": "Southside, Vice City sits in Vice-Dale County. Worth knowing on the map: Random events (8), SCOOP containers (6), Safes (6), Ahol street art (4), Towable ATMs (4), Cocaine flamingos (3).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/southside.svg",
-  "heroVideo": "",
-  "footprint": "/districts/southside.svg",
-  "coordinates": {
-   "x": 61.9,
-   "y": 65.7
-  },
   "game": {
    "x": -1792,
    "y": -2091
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 149,
   "stats": {
    "Collectibles": 18,
@@ -2610,24 +2232,10 @@
   "name": "Leonard County",
   "county": "Leonard County",
   "parent": "Countryside",
-  "icon": "🌾",
-  "lore": "136 mapped spots in Leonard County — Under the bridges (20), SCOOP containers (7), Stunt jumps (6).",
-  "fullDescription": "The open countryside of Leonard County, outside the named towns. Worth knowing on the map: Under the bridges (20), SCOOP containers (7), Stunt jumps (6), Random events (6), Shooting ranges (6), Safes (6).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/leonard-county.svg",
-  "heroVideo": "",
-  "footprint": "/districts/leonard-county.svg",
-  "coordinates": {
-   "x": 67.1,
-   "y": 33.3
-  },
   "game": {
    "x": -1127,
    "y": 3573
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 136,
   "stats": {
    "Collectibles": 17,
@@ -2704,24 +2312,10 @@
   "name": "Rialto Islands",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "133 mapped spots in Rialto Islands — Safes (16), Magazines, books and comics (3), Vice City Manatees (3).",
-  "fullDescription": "Rialto Islands sits in Vice-Dale County. Worth knowing on the map: Safes (16), Magazines, books and comics (3), Vice City Manatees (3), Basketball hoops (3), Standout vehicles (2), Under the bridges (2).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/rialto-islands.svg",
-  "heroVideo": "",
-  "footprint": "/districts/rialto-islands.svg",
-  "coordinates": {
-   "x": 79.7,
-   "y": 46.5
-  },
   "game": {
    "x": 513,
    "y": 1259
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 133,
   "stats": {
    "Collectibles": 5,
@@ -2790,24 +2384,10 @@
   "name": "Vice Decor District",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "118 mapped spots in Vice Decor District, Vice City — Street food and kiosks (7), SCOOP containers (5), Ahol street art (5).",
-  "fullDescription": "Vice Decor District, Vice City sits in Vice-Dale County. Worth knowing on the map: Street food and kiosks (7), SCOOP containers (5), Ahol street art (5), Safes (5), Towable ATMs (4), Stunt jumps (3).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/vice-decor-district.svg",
-  "heroVideo": "",
-  "footprint": "/districts/vice-decor-district.svg",
-  "coordinates": {
-   "x": 73.9,
-   "y": 41.3
-  },
   "game": {
    "x": -235,
    "y": 2179
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 118,
   "stats": {
    "Collectibles": 15,
@@ -2871,24 +2451,10 @@
   "name": "Vice-Dale County",
   "county": "Vice-Dale County",
   "parent": "Countryside",
-  "icon": "🌾",
-  "lore": "116 mapped spots in Vice-Dale County — Under the bridges (14), Random events (8), SCOOP containers (3).",
-  "fullDescription": "The open countryside of Vice-Dale County, outside the named towns. Worth knowing on the map: Under the bridges (14), Random events (8), SCOOP containers (3), Safes (3), Doubloons (2), Delights dancers (2).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/vice-dale-county.svg",
-  "heroVideo": "",
-  "footprint": "/districts/vice-dale-county.svg",
-  "coordinates": {
-   "x": 74.4,
-   "y": 49.6
-  },
   "game": {
    "x": -170,
    "y": 731
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 116,
   "stats": {
    "Collectibles": 6,
@@ -2958,24 +2524,10 @@
   "name": "Stockyard",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "114 mapped spots in Stockyard, Vice City — Random events (8), Cafes and takeout (5), Safes (4).",
-  "fullDescription": "Stockyard, Vice City sits in Vice-Dale County. Worth knowing on the map: Random events (8), Cafes and takeout (5), Safes (4), Standout vehicles (4), Bars and clubs (3), Street food and kiosks (3). 6 story missions start here, beginning with “Safe Word” in Chapter 3.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/stockyard.svg",
-  "heroVideo": "",
-  "footprint": "/districts/stockyard.svg",
-  "coordinates": {
-   "x": 73.3,
-   "y": 43.3
-  },
   "game": {
    "x": -318,
    "y": 1821
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 114,
   "stats": {
    "Collectibles": 4,
@@ -3063,24 +2615,10 @@
   "name": "Gellhorn International Raceway",
   "county": "Kelly County",
   "parent": "",
-  "icon": "🏁",
-  "lore": "92 mapped spots in Gellhorn International Raceway — Under the bridges (10), Random events (6), Races (3).",
-  "fullDescription": "Gellhorn International Raceway sits in Kelly County. Worth knowing on the map: Under the bridges (10), Random events (6), Races (3), SCOOP containers (2), Stunt jumps (2), Meteorites (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/gellhorn-international-raceway.svg",
-  "heroVideo": "",
-  "footprint": "/districts/gellhorn-international-raceway.svg",
-  "coordinates": {
-   "x": 26.0,
-   "y": 42.6
-  },
   "game": {
    "x": -6453,
    "y": 1958
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 92,
   "stats": {
    "Collectibles": 3,
@@ -3140,24 +2678,10 @@
   "name": "Bayside",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "⚓",
-  "lore": "87 mapped spots in Bayside, Vice City — Ahol street art (3), Knife flights (3), WAiNK scans (2).",
-  "fullDescription": "Bayside, Vice City sits in Vice-Dale County. Worth knowing on the map: Ahol street art (3), Knife flights (3), WAiNK scans (2), Magazines, books and comics (2), BASE jumps (2), Random events (2). 5 story missions start here, beginning with “Meet the Heders” in Chapter 3. Safehouse: Bayside Apartments.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/bayside.svg",
-  "heroVideo": "",
-  "footprint": "/districts/bayside.svg",
-  "coordinates": {
-   "x": 72.8,
-   "y": 47.8
-  },
   "game": {
    "x": -386,
    "y": 1034
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 87,
   "stats": {
    "Collectibles": 9,
@@ -3237,24 +2761,10 @@
   "name": "Gloriana Key",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "82 mapped spots in Gloriana Key — Doubloons (7), SCOOP containers (6), Bars and clubs (3).",
-  "fullDescription": "Gloriana Key sits in Vice-Dale County. Worth knowing on the map: Doubloons (7), SCOOP containers (6), Bars and clubs (3), Car meets (1), Cocaine flamingos (1), WAiNK scans (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/gloriana-key.svg",
-  "heroVideo": "",
-  "footprint": "/districts/gloriana-key.svg",
-  "coordinates": {
-   "x": 80.8,
-   "y": 63.6
-  },
   "game": {
    "x": 650,
    "y": -1723
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 82,
   "stats": {
    "Collectibles": 15,
@@ -3319,24 +2829,10 @@
   "name": "Millport",
   "county": "Lummox County",
   "parent": "",
-  "icon": "⚓",
-  "lore": "74 mapped spots in Millport — SCOOP containers (7), Safes (6), Meteorites (4).",
-  "fullDescription": "Millport sits in Lummox County. Worth knowing on the map: SCOOP containers (7), Safes (6), Meteorites (4), Random events (4), NINE1NINE dancers (3), Convenience stores (3).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/millport.svg",
-  "heroVideo": "",
-  "footprint": "/districts/millport.svg",
-  "coordinates": {
-   "x": 67.6,
-   "y": 16.7
-  },
   "game": {
    "x": -1060,
    "y": 6485
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 74,
   "stats": {
    "Collectibles": 13,
@@ -3403,24 +2899,10 @@
   "name": "Catalan Key",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "70 mapped spots in Catalan Key — Doubloons (4), SCOOP containers (3), WAiNK scans (2).",
-  "fullDescription": "Catalan Key sits in Vice-Dale County. Worth knowing on the map: Doubloons (4), SCOOP containers (3), WAiNK scans (2), Safes (2), Street food and kiosks (2), Cocaine flamingos (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/catalan-key.svg",
-  "heroVideo": "",
-  "footprint": "/districts/catalan-key.svg",
-  "coordinates": {
-   "x": 74.6,
-   "y": 65.6
-  },
   "game": {
    "x": -155,
    "y": -2080
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 70,
   "stats": {
    "Collectibles": 13,
@@ -3482,24 +2964,10 @@
   "name": "Dalton Island",
   "county": "Vice-Dale County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "66 mapped spots in Dalton Island — SCOOP containers (8), Meteorites (3), Top Fun drone races (3).",
-  "fullDescription": "Dalton Island sits in Vice-Dale County. Worth knowing on the map: SCOOP containers (8), Meteorites (3), Top Fun drone races (3), Bars and clubs (2), Doubloons (1), Underwater discoveries (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/dalton-island.svg",
-  "heroVideo": "",
-  "footprint": "/districts/dalton-island.svg",
-  "coordinates": {
-   "x": 89.6,
-   "y": 61.3
-  },
   "game": {
    "x": 1803,
    "y": -1333
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 66,
   "stats": {
    "Collectibles": 14,
@@ -3560,24 +3028,10 @@
   "name": "Shoreline",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "59 mapped spots in Shoreline, Vice City — Street food and kiosks (11), WAiNK scans (4), Cafes and takeout (3).",
-  "fullDescription": "Shoreline, Vice City sits in Vice-Dale County. Worth knowing on the map: Street food and kiosks (11), WAiNK scans (4), Cafes and takeout (3), Sportswear stores (2), Vice City Narcos (2), Safes (2).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/shoreline.svg",
-  "heroVideo": "",
-  "footprint": "/districts/shoreline.svg",
-  "coordinates": {
-   "x": 73.9,
-   "y": 53.0
-  },
   "game": {
    "x": -243,
    "y": 131
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 59,
   "stats": {
    "Collectibles": 5,
@@ -3645,24 +3099,10 @@
   "name": "Tisha-Wocka",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "📍",
-  "lore": "55 mapped spots in Tisha-Wocka, Vice City — Street food and kiosks (10), Under the bridges (6), Pool tables (5).",
-  "fullDescription": "Tisha-Wocka, Vice City sits in Vice-Dale County. Worth knowing on the map: Street food and kiosks (10), Under the bridges (6), Pool tables (5), Random events (4), Cocaine flamingos (3), Electronics stores (3).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/tisha-wocka.svg",
-  "heroVideo": "",
-  "footprint": "/districts/tisha-wocka.svg",
-  "coordinates": {
-   "x": 54.1,
-   "y": 49.2
-  },
   "game": {
    "x": -2805,
    "y": 788
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 55,
   "stats": {
    "Collectibles": 4,
@@ -3730,24 +3170,10 @@
   "name": "Allied Crystal",
   "county": "Kelly County",
   "parent": "Ambrosia",
-  "icon": "📍",
-  "lore": "53 mapped spots in Allied Crystal, Ambrosia — SCOOP containers (4), WAiNK scans (1), Magazines, books and comics (1).",
-  "fullDescription": "Allied Crystal, Ambrosia sits in Kelly County. Worth knowing on the map: SCOOP containers (4), WAiNK scans (1), Magazines, books and comics (1), Ed Comics Universe (1), Vice City Manatees (1), Top Fun drone races (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/allied-crystal.svg",
-  "heroVideo": "",
-  "footprint": "/districts/allied-crystal.svg",
-  "coordinates": {
-   "x": 53.3,
-   "y": 33.1
-  },
   "game": {
    "x": -2916,
    "y": 3608
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 53,
   "stats": {
    "Collectibles": 6,
@@ -3803,24 +3229,10 @@
   "name": "Emerald Springs",
   "county": "Kelly County",
   "parent": "",
-  "icon": "📍",
-  "lore": "49 mapped spots in Emerald Springs — Meteorites (11), Random events (8), WAiNK scans (4).",
-  "fullDescription": "Emerald Springs sits in Kelly County. Worth knowing on the map: Meteorites (11), Random events (8), WAiNK scans (4), Street food and kiosks (4), Top Fun drone races (2), Safes (2).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/emerald-springs.svg",
-  "heroVideo": "",
-  "footprint": "/districts/emerald-springs.svg",
-  "coordinates": {
-   "x": 44.2,
-   "y": 40.7
-  },
   "game": {
    "x": -4099,
    "y": 2286
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 49,
   "stats": {
    "Collectibles": 16,
@@ -3887,24 +3299,10 @@
   "name": "Southwind",
   "county": "Mariana County",
   "parent": "",
-  "icon": "📍",
-  "lore": "43 mapped spots in Southwind — Random events (4), Basketball hoops (2), Meteorites (1).",
-  "fullDescription": "Southwind sits in Mariana County. Worth knowing on the map: Random events (4), Basketball hoops (2), Meteorites (1), Los Santos Pounders (1), Pool tables (1), Arcade machines (1). 1 story mission start here, beginning with “Clear Skies” in Chapter 1.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/southwind.svg",
-  "heroVideo": "",
-  "footprint": "/districts/southwind.svg",
-  "coordinates": {
-   "x": 26.8,
-   "y": 90.3
-  },
   "game": {
    "x": -6349,
    "y": -6411
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 43,
   "stats": {
    "Collectibles": 1,
@@ -3972,24 +3370,10 @@
   "name": "Buckskin",
   "county": "Kelly County",
   "parent": "",
-  "icon": "📍",
-  "lore": "40 mapped spots in Buckskin — Random events (5), Cafes and takeout (3), SCOOP containers (2).",
-  "fullDescription": "Buckskin sits in Kelly County. Worth knowing on the map: Random events (5), Cafes and takeout (3), SCOOP containers (2), Ed Comics Universe (2), Safes (2), Convenience stores (2).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/buckskin.svg",
-  "heroVideo": "",
-  "footprint": "/districts/buckskin.svg",
-  "coordinates": {
-   "x": 46.2,
-   "y": 49.1
-  },
   "game": {
    "x": -3835,
    "y": 816
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 40,
   "stats": {
    "Collectibles": 4,
@@ -4056,24 +3440,10 @@
   "name": "Tequesta Retreat",
   "county": "Vice-Dale County",
   "parent": "Vice City",
-  "icon": "🏙️",
-  "lore": "39 mapped spots in Tequesta Retreat, Vice City — Magazines, books and comics (4), SCOOP containers (3), Bars and clubs (2).",
-  "fullDescription": "Tequesta Retreat, Vice City sits in Vice-Dale County. Worth knowing on the map: Magazines, books and comics (4), SCOOP containers (3), Bars and clubs (2), NINE1NINE dancers (1), Liberty City Penetrators (1), Stunt jumps (1). 1 story mission start here, beginning with “Operation Savage Glory” in Chapter 5. Safehouse: Pegassi Residences North Tower.",
-  "heroImage": "",
-  "cardThumbnail": "/districts/tequesta-retreat.svg",
-  "heroVideo": "",
-  "footprint": "/districts/tequesta-retreat.svg",
-  "coordinates": {
-   "x": 74.2,
-   "y": 59.7
-  },
   "game": {
    "x": -196,
    "y": -1038
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 39,
   "stats": {
    "Collectibles": 7,
@@ -4147,24 +3517,10 @@
   "name": "Bluegrass",
   "county": "Mariana County",
   "parent": "",
-  "icon": "📍",
-  "lore": "33 mapped spots in Bluegrass — SCOOP containers (6), Under the bridges (2), Cocaine flamingos (1).",
-  "fullDescription": "Bluegrass sits in Mariana County. Worth knowing on the map: SCOOP containers (6), Under the bridges (2), Cocaine flamingos (1), Vice City Club de Futbol (1), Los Santos Pounders (1), BASE jumps (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/bluegrass.svg",
-  "heroVideo": "",
-  "footprint": "/districts/bluegrass.svg",
-  "coordinates": {
-   "x": 56.2,
-   "y": 67.2
-  },
   "game": {
    "x": -2536,
    "y": -2367
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 33,
   "stats": {
    "Collectibles": 7,
@@ -4216,24 +3572,10 @@
   "name": "Peregrine Bay",
   "county": "Mariana County",
   "parent": "",
-  "icon": "⚓",
-  "lore": "33 mapped spots in Peregrine Bay — SCOOP containers (4), Stunt jumps (2), Top Fun drone races (2).",
-  "fullDescription": "Peregrine Bay sits in Mariana County. Worth knowing on the map: SCOOP containers (4), Stunt jumps (2), Top Fun drone races (2), Safes (2), Cocaine flamingos (1), Vice City Narcos (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/peregrine-bay.svg",
-  "heroVideo": "",
-  "footprint": "/districts/peregrine-bay.svg",
-  "coordinates": {
-   "x": 62.3,
-   "y": 73.3
-  },
   "game": {
    "x": -1741,
    "y": -3435
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 33,
   "stats": {
    "Collectibles": 5,
@@ -4282,24 +3624,10 @@
   "name": "Grayson",
   "county": "Lummox County",
   "parent": "",
-  "icon": "📍",
-  "lore": "31 mapped spots in Grayson — Random events (4), Meteorites (2), WAiNK scans (2).",
-  "fullDescription": "Grayson sits in Lummox County. Worth knowing on the map: Random events (4), Meteorites (2), WAiNK scans (2), SCOOP containers (1), Tattoo magazines (1), NINE1NINE dancers (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/grayson.svg",
-  "heroVideo": "",
-  "footprint": "/districts/grayson.svg",
-  "coordinates": {
-   "x": 32.4,
-   "y": 15.3
-  },
   "game": {
    "x": -5622,
    "y": 6737
   },
-  "borderColor": "#A100F2",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 31,
   "stats": {
    "Collectibles": 6,
@@ -4364,24 +3692,10 @@
   "name": "Abismo Key",
   "county": "Mariana County",
   "parent": "",
-  "icon": "🏝️",
-  "lore": "29 mapped spots in Abismo Key — Meteorites (8), WAiNK scans (2), Random events (2).",
-  "fullDescription": "Abismo Key sits in Mariana County. Worth knowing on the map: Meteorites (8), WAiNK scans (2), Random events (2), Fishing spots (2), Cocaine flamingos (1), Underwater discoveries (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/abismo-key.svg",
-  "heroVideo": "",
-  "footprint": "/districts/abismo-key.svg",
-  "coordinates": {
-   "x": 38.8,
-   "y": 96.0
-  },
   "game": {
    "x": -4802,
    "y": -7401
   },
-  "borderColor": "#FF1493",
-  "glowColor": "#00FFFF",
-  "featured": false,
   "total": 29,
   "stats": {
    "Collectibles": 13,
@@ -4436,24 +3750,10 @@
   "name": "Moreau",
   "county": "Lummox County",
   "parent": "",
-  "icon": "📍",
-  "lore": "21 mapped spots in Moreau — Random events (4), Meteorites (2), WAiNK scans (2).",
-  "fullDescription": "Moreau sits in Lummox County. Worth knowing on the map: Random events (4), Meteorites (2), WAiNK scans (2), America's Next Top Hooker (2), Easter eggs and mysteries (2), NINE1NINE dancers (1).",
-  "heroImage": "",
-  "cardThumbnail": "/districts/moreau.svg",
-  "heroVideo": "",
-  "footprint": "/districts/moreau.svg",
-  "coordinates": {
-   "x": 45.7,
-   "y": 8.8
-  },
   "game": {
    "x": -3903,
    "y": 7866
   },
-  "borderColor": "#00FFFF",
-  "glowColor": "#FF1493",
-  "featured": false,
   "total": 21,
   "stats": {
    "Collectibles": 4,

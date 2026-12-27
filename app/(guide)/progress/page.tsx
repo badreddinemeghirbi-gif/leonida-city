@@ -1,0 +1,3 @@
+import type { Metadata } from 'next'; import Progress from '@/components/Progress'; import raw from '@/data/missions.json';
+export const metadata: Metadata = { title: 'GTA 6 100% progress tracker', description: 'Track your GTA 6 missions, collectibles, card sets, stunts and rare cars in one place. No account needed.', alternates: { canonical: '/progress' } };
+export default function Page() { return <main className="page"><h1>My progress</h1><p className="lede">Tick missions in the guide and mark spots as found on the map. It all adds up here, saved in this browser with no account.</p><Progress missions={raw.missions.length} full /></main>; }

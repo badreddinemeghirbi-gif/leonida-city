@@ -1,41 +1,14 @@
 import type { NextConfig } from 'next';
 
-/* Old pre-release location pages that don't exist in the final game, or were
-   renamed. Permanent redirects keep their search ranking. */
-const OLD_LOCATIONS: Record<string, string> = {
-  'downtown-vice-city': '/location/downtown',
-  'little-havana': '/location/little-cuba',
-  'escobar-international': '/location/vice-city-international-airport',
-  'viceport-harbor': '/location/port-vice-city',
-  'prawn-island': '/locations',
-  'the-malls': '/locations',
-  'vice-point': '/locations',
-  'rockstar-island': '/locations',
+/* Pages from earlier versions of the site keep working through permanent redirects. */
+const MOVED: Record<string, string> = {
+  '/location/downtown-vice-city': '/location/downtown', '/location/little-havana': '/location/little-cuba', '/location/escobar-international': '/location/vice-city-international-airport', '/location/viceport-harbor': '/location/port-vice-city',
+  '/location/prawn-island': '/locations', '/location/the-malls': '/locations', '/location/vice-point': '/locations', '/location/rockstar-island': '/locations',
+  '/gallery': '/tour', '/news/gta-6-release-date-tracker': '/news', '/news/what-rockstar-has-confirmed': '/news',
 };
-
+const keep = (s: number) => [{ key: 'Cache-Control', value: `public, max-age=${s}, stale-while-revalidate=604800` }];
 const nextConfig: NextConfig = {
-  images: {
-    qualities: [70, 72, 75],
-  },
-  async redirects() {
-    return Object.entries(OLD_LOCATIONS).map(([from, to]) => ({
-      source: `/location/${from}`,
-      destination: to,
-      permanent: true,
-    }));
-  },
-  async headers() {
-    return [
-      {
-        source: '/data/:file*',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=3600, stale-while-revalidate=86400' }],
-      },
-      {
-        source: '/districts/:file*',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800' }],
-      },
-    ];
-  },
+  async redirects() { return Object.entries(MOVED).map(([source, destination]) => ({ source, destination, permanent: true })); },
+  async headers() { return [{ source: '/geo/:f*', headers: keep(86400) }, { source: '/stills/:f*', headers: keep(604800) }, { source: '/data/:f*', headers: keep(3600) }]; },
 };
-
 export default nextConfig;

@@ -1,72 +1,23 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
-import Script from 'next/script';
+import localFont from 'next/font/local';
 import { Analytics } from '@vercel/analytics/next';
-import Providers from '@/components/Providers';
-import SiteHeader from '@/components/SiteHeader';
-import SiteFooter from '@/components/SiteFooter';
-import ClientChrome from '@/components/ClientChrome';
 import './globals.css';
 
-const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
-
-const ADSENSE_CLIENT = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+const display = localFont({ src: './fonts/anybody.woff2', variable: '--display', weight: '100 900', display: 'swap', declarations: [{ prop: 'font-stretch', value: '50% 150%' }] });
+const text = localFont({ src: './fonts/schibsted.woff2', variable: '--text', weight: '400 900', display: 'swap' });
+const ADSENSE = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://leonida.city'),
-  title: {
-    default: 'LEONIDA.CITY — Your Vice City Companion | GTA 6',
-    template: '%s | LEONIDA.CITY',
-  },
-  description:
-    'The free GTA 6 companion: a live map of 10,000+ places in Leonida, all 91 missions with a spoiler-free tracker, confirmed cheat codes, collectibles, cars and weapons.',
-  keywords: ['GTA 6', 'Vice City', 'Leonida', 'GTA VI', 'game guide', 'interactive map', 'game companion'],
-  authors: [{ name: 'LEONIDA.CITY' }],
+  title: { default: 'Leonida City: GTA 6 map, guide and secrets', template: '%s | Leonida City' },
+  description: 'The GTA 6 map in 3D with every collectible, rare car and safe code, plus missions in order, confirmed cheats, easter eggs and a progress tracker.',
   alternates: { canonical: '/' },
-  openGraph: {
-    title: 'LEONIDA.CITY — Explore Vice City',
-    description: 'Live GTA 6 map, mission tracker, cheat codes and 100% checklist for Leonida.',
-    url: 'https://leonida.city',
-    siteName: 'LEONIDA.CITY',
-    type: 'website',
-    images: [{ url: '/images/map-high.png', width: 1200, height: 630, alt: 'Map of Leonida State' }],
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'LEONIDA.CITY — Your Vice City Companion',
-    description: 'Live GTA 6 map, mission tracker, cheat codes and 100% checklist for Leonida.',
-    images: ['/images/map-high.png'],
-  },
-  robots: { index: true, follow: true },
+  openGraph: { title: 'Leonida City', description: 'The GTA 6 map in 3D, missions, cheats, rare cars, easter eggs and safe codes.', url: '/', siteName: 'Leonida City', type: 'website', images: [{ url: '/stills/share.jpg', width: 1200, height: 630, alt: 'Ocean Beach and Downtown Vice City at sunset on the Leonida City 3D map' }] },
+  twitter: { card: 'summary_large_image', title: 'Leonida City', description: 'The GTA 6 map in 3D, missions, cheats, rare cars, easter eggs and safe codes.', images: ['/stills/share.jpg'] },
+  ...(ADSENSE ? { other: { 'google-adsense-account': ADSENSE } } : {}),
 };
-
-export const viewport: Viewport = {
-  themeColor: '#000000',
-  width: 'device-width',
-  initialScale: 1,
-};
+export const viewport: Viewport = { themeColor: '#04363d', width: 'device-width', initialScale: 1, viewportFit: 'cover' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <html lang="en" className={inter.variable}>
-      <body className="flex min-h-screen flex-col bg-black text-white antialiased">
-        <Providers>
-        <SiteHeader />
-        <div className="flex-1">{children}</div>
-        <SiteFooter />
-        <ClientChrome />
-        <Analytics />
-        </Providers>
-
-        {ADSENSE_CLIENT && (
-          <Script
-            async
-            strategy="afterInteractive"
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
-            crossOrigin="anonymous"
-          />
-        )}
-      </body>
-    </html>
-  );
+  return <html lang="en" className={`${display.variable} ${text.variable}`}><body>{children}<Analytics /></body></html>;
 }
